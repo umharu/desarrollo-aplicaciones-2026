@@ -6,6 +6,23 @@
   <meta name="description" content="Portfolio de producciones estudiantiles de la materia Desarrollo de aplicaciones, ciclo lectivo 2026." />
   <meta name="color-scheme" content="dark" />
   <title>Desarrollo de aplicaciones 2026 · Portfolio</title>
+
+  <!-- Open Graph / redes sociales -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Desarrollo de aplicaciones 2026 · Portfolio" />
+  <meta property="og:description" content="Portfolio de producciones estudiantiles de la materia Desarrollo de aplicaciones — Colegio N.º 2 D.E. 1 «Domingo Faustino Sarmiento»." />
+  <meta property="og:url" content="https://umharu.github.io/desarrollo-aplicaciones-2026/" />
+  <meta property="og:image" content="https://umharu.github.io/desarrollo-aplicaciones-2026/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Desarrollo de aplicaciones 2026 · Portfolio" />
+  <meta name="twitter:description" content="Portfolio de producciones estudiantiles — Desarrollo de aplicaciones 2026." />
+  <meta name="twitter:image" content="https://umharu.github.io/desarrollo-aplicaciones-2026/assets/og-image.png" />
+
+  <!-- Progressive enhancement: marca que hay JS para revelar buscador y filtros -->
+  <script>document.documentElement.classList.add('js');</script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -31,29 +48,32 @@
       </p>
 
       <section class="stats" id="estadisticas" aria-label="Estadísticas del portfolio">
-        <div class="stat">
-          <span class="stat__num" id="stat-alumnos">—</span>
-          <span class="stat__label">Alumnos</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num" id="stat-apps">—</span>
-          <span class="stat__label">Aplicaciones desplegadas</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num" id="stat-github">—</span>
-          <span class="stat__label">Enlaces de GitHub</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num" id="stat-ciclo">2026</span>
-          <span class="stat__label">Ciclo lectivo</span>
-        </div>
+        <!-- STATS:INICIO -->
+<div class="stat">
+  <span class="stat__num" id="stat-alumnos" data-target="17">17</span>
+  <span class="stat__label">Alumnos</span>
+</div>
+<div class="stat">
+  <span class="stat__num" id="stat-apps" data-target="26">26</span>
+  <span class="stat__label">Aplicaciones desplegadas</span>
+</div>
+<div class="stat">
+  <span class="stat__num" id="stat-github" data-target="18">18</span>
+  <span class="stat__label">Enlaces de GitHub</span>
+  <span class="stat__sub">16 perfiles · 2 repos</span>
+</div>
+<div class="stat">
+  <span class="stat__num" id="stat-ciclo">2026</span>
+  <span class="stat__label">Ciclo lectivo</span>
+</div>
+<!-- STATS:FIN -->
       </section>
     </div>
   </header>
 
   <main id="contenido" class="contenedor">
     <div class="barra-busqueda">
-      <div class="buscador">
+      <div class="buscador js-only">
         <svg class="buscador__icono" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <path d="M21 21l-4.3-4.3m1.8-5.2a7 7 0 11-14 0 7 7 0 0114 0z"
                 fill="none" stroke="currentColor" stroke-width="2"
@@ -63,10 +83,581 @@
                placeholder="Buscar por alumno o proyecto…"
                aria-label="Buscar por nombre de alumno o proyecto" />
       </div>
-      <p class="contador" id="contador" role="status" aria-live="polite"></p>
+      <p class="contador" id="contador" role="status" aria-live="polite">
+        <!-- CONTADOR:INICIO -->
+<strong>26</strong> producciones · <strong>17</strong> alumnos
+<!-- CONTADOR:FIN -->
+      </p>
     </div>
 
-    <div id="galeria" class="galeria" aria-live="polite"></div>
+    <div class="filtros js-only" id="filtros" role="group" aria-label="Filtrar proyectos por categoría">
+      <!-- FILTROS:INICIO -->
+<button type="button" class="filtro is-active" data-tag="">Todos</button>
+<button type="button" class="filtro" data-tag="finanzas-egresados">Finanzas/Egresados</button>
+<button type="button" class="filtro" data-tag="deportes">Deportes</button>
+<button type="button" class="filtro" data-tag="educacion">Educación</button>
+<button type="button" class="filtro" data-tag="bienestar">Bienestar</button>
+<button type="button" class="filtro" data-tag="comercio">Comercio</button>
+<button type="button" class="filtro" data-tag="seguridad">Seguridad</button>
+<button type="button" class="filtro" data-tag="juegos">Juegos</button>
+<!-- FILTROS:FIN -->
+    </div>
+
+    <div id="galeria" class="galeria">
+      <!-- GALERIA:INICIO -->
+<section class="alumno" id="alumno-aaron-p" data-nombre="aaron p." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Aaron P.</h2>
+      <a class="alumno__github" href="https://github.com/aaronperez10" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Aaron P. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">2 producciones</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="deportes" data-titulo="uefa champions league" data-descr="temporada 2026/27  fase de liga">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/aaron-p-1.webp" alt="Captura de la aplicación UEFA Champions League" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Deportes</span></div>
+    <h3 class="tarjeta__titulo">UEFA Champions League</h3>
+    <p class="tarjeta__desc">Temporada 2026/27 • Fase de Liga</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://proyecto-champions.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación UEFA Champions League (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+<article class="tarjeta" data-tags="finanzas-egresados" data-titulo="futuropro  dashboard para egresados" data-descr="gestion financiera &amp; planificador para egresados">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/aaron-p-2.webp" alt="Captura de la aplicación FuturoPro — Dashboard para Egresados" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Finanzas/Egresados</span></div>
+    <h3 class="tarjeta__titulo">FuturoPro — Dashboard para Egresados</h3>
+    <p class="tarjeta__desc">Gestión Financiera &amp; Planificador para Egresados</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://proyecto-solucion-trabajo.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación FuturoPro — Dashboard para Egresados (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-agustin-a" data-nombre="agustin a." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Agustin A.</h2>
+      <a class="alumno__github" href="https://github.com/AgusMessi" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Agustin A. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">2 producciones</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="finanzas-egresados" data-titulo="gastofacil  control de gastos" data-descr="controla tus gastos, vive tranquilo">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/agustin-a-1.webp" alt="Captura de la aplicación GastoFácil — Control de Gastos" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Finanzas/Egresados</span></div>
+    <h3 class="tarjeta__titulo">GastoFácil — Control de Gastos</h3>
+    <p class="tarjeta__desc">Controla tus gastos, vive tranquilo</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://trabajo-12-11.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación GastoFácil — Control de Gastos (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+<article class="tarjeta" data-tags="finanzas-egresados" data-titulo="simulador de independencia y presupuesto" data-descr="guia practica y financiera para egresados de secundaria">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/agustin-a-2.webp" alt="Captura de la aplicación Simulador de Independencia y Presupuesto" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Finanzas/Egresados</span></div>
+    <h3 class="tarjeta__titulo">Simulador de Independencia y Presupuesto</h3>
+    <p class="tarjeta__desc">Guía práctica y financiera para egresados de secundaria</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://proyecto-vercel-chi-ochre.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Simulador de Independencia y Presupuesto (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-aron-s" data-nombre="aron s." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Aron S.</h2>
+      <a class="alumno__github" href="https://github.com/Aron-23" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Aron S. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">1 producción</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="juegos" data-titulo="gamezone" data-descr="explora los mejores videojuegos del momento, mantente al dia con las ultimas noticias y guarda tus titulos favoritos en un solo lugar.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/aron-s-1.webp" alt="Captura de la aplicación GameZone" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Juegos</span></div>
+    <h3 class="tarjeta__titulo">GameZone</h3>
+    <p class="tarjeta__desc">Explora los mejores videojuegos del momento, mantente al día con las últimas noticias y guarda tus títulos favoritos en un solo lugar.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://trabajo-final-3-11-hq24.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación GameZone (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-artem-m" data-nombre="artem m." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Artem M.</h2>
+      <a class="alumno__github" href="https://github.com/Foxtrot-Kilo" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Artem M. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">1 producción</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="bienestar" data-titulo="despeja" data-descr="escribi todo lo que te genera resistencia en un solo bloque. el sistema lo separa y dosifica.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/artem-m-1.webp" alt="Captura de la aplicación DESPEJÁ" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Bienestar</span></div>
+    <h3 class="tarjeta__titulo">DESPEJÁ</h3>
+    <p class="tarjeta__desc">Escribí todo lo que te genera resistencia en un solo bloque. El sistema lo separa y dosifica.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://despeja-proyecto-final.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación DESPEJÁ (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-axel-y" data-nombre="axel y." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Axel Y.</h2>
+      <a class="alumno__github" href="https://github.com/axely687" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Axel Y. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">1 producción</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="bienestar" data-titulo="mente en equilibrio" data-descr="aplicacion de bienestar emocional para el seguimiento del estado de animo.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/axel-y-1.webp" alt="Captura de la aplicación Mente en Equilibrio" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Bienestar</span></div>
+    <h3 class="tarjeta__titulo">Mente en Equilibrio</h3>
+    <p class="tarjeta__desc">Aplicación de bienestar emocional para el seguimiento del estado de ánimo.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://12-11-wheat.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Mente en Equilibrio (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-ezequiel-a" data-nombre="ezequiel a." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Ezequiel A.</h2>
+      <a class="alumno__github" href="https://github.com/ezequielmessi123" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Ezequiel A. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">2 producciones</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="deportes" data-titulo="radiografia del mercado de pases" data-descr="analisis comparativo de transferencias al exterior (2014 - 2024)">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/ezequiel-a-1.webp" alt="Captura de la aplicación Radiografía del Mercado de Pases" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Deportes</span></div>
+    <h3 class="tarjeta__titulo">Radiografía del Mercado de Pases</h3>
+    <p class="tarjeta__desc">Análisis comparativo de transferencias al exterior (2014 - 2024)</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://trabajofinal-murex.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Radiografía del Mercado de Pases (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+<article class="tarjeta" data-tags="finanzas-egresados" data-titulo="gestor de egresados  control financiero" data-descr="viaje de fin de curso, cena, fiesta y eventos">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/ezequiel-a-2.webp" alt="Captura de la aplicación Gestor de Egresados — Control Financiero" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Finanzas/Egresados</span></div>
+    <h3 class="tarjeta__titulo">Gestor de Egresados — Control Financiero</h3>
+    <p class="tarjeta__desc">Viaje de fin de curso, cena, fiesta y eventos 🎓✨</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://trabajo-practico-cyan-ten.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Gestor de Egresados — Control Financiero (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-genesis-p" data-nombre="genesis p." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Genesis P.</h2>
+      <a class="alumno__github" href="https://github.com/genesisnoeliapeche737-sudo" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Genesis P. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">2 producciones</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="bienestar" data-titulo="que cocino hoy?" data-descr="encontra recetas con los ingredientes que ya tenes en tu cocina.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/genesis-p-1.webp" alt="Captura de la aplicación ¿Qué Cocino Hoy?" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Bienestar</span></div>
+    <h3 class="tarjeta__titulo">¿Qué Cocino Hoy?</h3>
+    <p class="tarjeta__desc">Encontrá recetas con los ingredientes que ya tenés en tu cocina.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://que-cocino-hoy-ruby.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación ¿Qué Cocino Hoy? (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+      <a class="btn btn--codigo" href="https://github.com/genesisnoeliapeche737-sudo/que-cocino-hoy" target="_blank" rel="noopener noreferrer" aria-label="Ver el código fuente de ¿Qué Cocino Hoy? (se abre en una pestaña nueva)">Código fuente</a>
+    </div>
+  </div>
+</article>
+<article class="tarjeta" data-tags="educacion" data-titulo="mi ruta academica  planificador de estudios" data-descr="organiza carreras, cursos, inscripciones y tareas de estudio en un solo lugar.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/genesis-p-2.webp" alt="Captura de la aplicación Mi Ruta Académica — Planificador de Estudios" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Educación</span></div>
+    <h3 class="tarjeta__titulo">Mi Ruta Académica — Planificador de Estudios</h3>
+    <p class="tarjeta__desc">Organizá carreras, cursos, inscripciones y tareas de estudio en un solo lugar.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://planificador-estudios-planificador.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Mi Ruta Académica — Planificador de Estudios (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-guido-c" data-nombre="guido c." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Guido C.</h2>
+      <a class="alumno__github" href="https://github.com/cguidoleonardo-lang" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Guido C. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">2 producciones</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="educacion" data-titulo="reanudar" data-descr="reanudar: tu espacio para organizar y retomar tu trabajo.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/guido-c-1.webp" alt="Captura de la aplicación Reanudar" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Educación</span></div>
+    <h3 class="tarjeta__titulo">Reanudar</h3>
+    <p class="tarjeta__desc">Reanudar: tu espacio para organizar y retomar tu trabajo.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://reanudar-app.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Reanudar (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+<article class="tarjeta" data-tags="educacion" data-titulo="uniprep  preparacion universitaria" data-descr="tu plataforma de exito universitario">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/guido-c-2.webp" alt="Captura de la aplicación UniPrep — Preparación Universitaria" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Educación</span></div>
+    <h3 class="tarjeta__titulo">UniPrep — Preparación Universitaria</h3>
+    <p class="tarjeta__desc">Tu plataforma de éxito universitario</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://uniprep-fawn.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación UniPrep — Preparación Universitaria (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-lautaro-c" data-nombre="lautaro c." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Lautaro C.</h2>
+      <a class="alumno__github" href="https://github.com/coaquiralautaro472-coder" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Lautaro C. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">1 producción</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="finanzas-egresados" data-titulo="primer empleo" data-descr="plataforma interactiva para la insercion laboral de jovenes recien egresados de la secundaria: generador de cv en vivo, simulador de entrevistas, checklist y portal de vacantes.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/lautaro-c-1.webp" alt="Captura de la aplicación Primer Empleo" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Finanzas/Egresados</span></div>
+    <h3 class="tarjeta__titulo">Primer Empleo</h3>
+    <p class="tarjeta__desc">Plataforma interactiva para la inserción laboral de jóvenes recién egresados de la secundaria: generador de CV en vivo, simulador de entrevistas, checklist y portal de vacantes.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://lautarocoaquira.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Primer Empleo (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-liz-p" data-nombre="liz p." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Liz P.</h2>
+      <a class="alumno__github" href="https://github.com/portilloliz817-spec" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Liz P. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">2 producciones</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="comercio" data-titulo="star hair salon" data-descr="en star hair salon nos dedicamos a cuidar tu cabello con los mejores tratamientos y profesionales.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/liz-p-1.webp" alt="Captura de la aplicación Star Hair Salon" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Comercio</span></div>
+    <h3 class="tarjeta__titulo">Star Hair Salon</h3>
+    <p class="tarjeta__desc">En STAR HAIR SALON nos dedicamos a cuidar tu cabello con los mejores tratamientos y profesionales.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://trabajado-practico.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Star Hair Salon (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+<article class="tarjeta" data-tags="bienestar educacion" data-titulo="balanceu  estudio, trabajo y vida" data-descr="planificador de horarios &amp; balance estudio-trabajo-vida">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/liz-p-2.webp" alt="Captura de la aplicación BalanceU — Estudio, Trabajo y Vida" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Bienestar</span><span class="tag">Educación</span></div>
+    <h3 class="tarjeta__titulo">BalanceU — Estudio, Trabajo y Vida</h3>
+    <p class="tarjeta__desc">Planificador de Horarios &amp; Balance Estudio-Trabajo-Vida</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://proyecto-212.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación BalanceU — Estudio, Trabajo y Vida (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-maximo-p" data-nombre="maximo p." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Maximo P.</h2>
+      <a class="alumno__github" href="https://github.com/maximo10perelli-tech" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Maximo P. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">2 producciones</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="deportes" data-titulo="copa sudamericana  dashboard" data-descr="cuadro completo, estadisticas avanzadas y goleadores de la fase final">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/maximo-p-1.webp" alt="Captura de la aplicación Copa Sudamericana — Dashboard" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Deportes</span></div>
+    <h3 class="tarjeta__titulo">Copa Sudamericana — Dashboard</h3>
+    <p class="tarjeta__desc">Cuadro completo, estadísticas avanzadas y goleadores de la fase final</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://trabajofinal-khaki-eight.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Copa Sudamericana — Dashboard (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+<article class="tarjeta" data-tags="finanzas-egresados" data-titulo="guia linkedin + github para egresados" data-descr="guia con pautas para construir los perfiles profesionales de linkedin y github, orientada a egresados tecnicos.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/placeholder.svg" alt="Captura no disponible de Guía LinkedIn + GitHub para Egresados" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Finanzas/Egresados</span></div>
+    <h3 class="tarjeta__titulo">Guía LinkedIn + GitHub para Egresados</h3>
+    <p class="tarjeta__desc">Guía con pautas para construir los perfiles profesionales de LinkedIn y GitHub, orientada a egresados técnicos.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://trabajo-practico-23-10.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Guía LinkedIn + GitHub para Egresados (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-mia-a" data-nombre="mia a." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Mia A.</h2>
+      <a class="alumno__github" href="https://github.com/micolaxaaaamor-pixel" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Mia A. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">1 producción</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="comercio" data-titulo="galeria de arte  cuadros hechos a mano" data-descr="coleccion exclusiva de cuadros pintados a mano. arte unico para espacios con personalidad.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/mia-a-1.webp" alt="Captura de la aplicación Galería de Arte — Cuadros Hechos a Mano" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Comercio</span></div>
+    <h3 class="tarjeta__titulo">Galería de Arte — Cuadros Hechos a Mano</h3>
+    <p class="tarjeta__desc">Colección exclusiva de cuadros pintados a mano. Arte único para espacios con personalidad.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://proyecto-cuadros.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Galería de Arte — Cuadros Hechos a Mano (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-miguel-c" data-nombre="miguel c." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Miguel C.</h2>
+      <a class="alumno__github" href="https://github.com/miguee019" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Miguel C. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">1 producción</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="educacion" data-titulo="eduplanner  planificador academico" data-descr="organiza tus clases, manten el control de tus tareas y calcula tu rendimiento academico.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/miguel-c-1.webp" alt="Captura de la aplicación EduPlanner — Planificador Académico" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Educación</span></div>
+    <h3 class="tarjeta__titulo">EduPlanner — Planificador Académico</h3>
+    <p class="tarjeta__desc">Organiza tus clases, mantén el control de tus tareas y calcula tu rendimiento académico.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://proyecto-final-seven-flame.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación EduPlanner — Planificador Académico (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-sarah-l" data-nombre="sarah l." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Sarah L.</h2>
+      <a class="alumno__github" href="https://github.com/Sahilytech" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Sarah L. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">1 producción</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="seguridad" data-titulo="destraba  defensa del consumidor" data-descr="plataforma ciudadana para resolver problemas cotidianos en argentina: defensa del consumidor, aumentos indebidos, cortes de servicio, estafas virtuales y garantias.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/sarah-l-1.webp" alt="Captura de la aplicación DEStraba — Defensa del Consumidor" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Seguridad</span></div>
+    <h3 class="tarjeta__titulo">DEStraba — Defensa del Consumidor</h3>
+    <p class="tarjeta__desc">Plataforma ciudadana para resolver problemas cotidianos en Argentina: defensa del consumidor, aumentos indebidos, cortes de servicio, estafas virtuales y garantías.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://destraba-argentina.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación DEStraba — Defensa del Consumidor (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-steven-a" data-nombre="steven a." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Steven A.</h2>
+      <a class="alumno__github" href="https://github.com/arevalossteven659-debug" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Steven A. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">1 producción</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="comercio" data-titulo="uniroom  alquileres y roomies" data-descr="la plataforma lider para estudiantes universitarios que buscan comodidad y la mejor convivencia.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/steven-a-1.webp" alt="Captura de la aplicación UniRoom — Alquileres y Roomies" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Comercio</span></div>
+    <h3 class="tarjeta__titulo">UniRoom — Alquileres y Roomies</h3>
+    <p class="tarjeta__desc">La plataforma líder para estudiantes universitarios que buscan comodidad y la mejor convivencia.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://stivi.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación UniRoom — Alquileres y Roomies (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+      <a class="btn btn--codigo" href="https://github.com/arevalossteven659-debug/Stivi" target="_blank" rel="noopener noreferrer" aria-label="Ver el código fuente de UniRoom — Alquileres y Roomies (se abre en una pestaña nueva)">Código fuente</a>
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-thiago-r" data-nombre="thiago r." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Thiago R.</h2>
+      <a class="alumno__github" href="https://github.com/thiago9878-del" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Thiago R. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">2 producciones</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="seguridad" data-titulo="cyberguard  auditor de http headers &amp; csp" data-descr="advanced http headers &amp; csp security intelligence engine">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/thiago-r-1.webp" alt="Captura de la aplicación CyberGuard — Auditor de HTTP Headers &amp; CSP" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Seguridad</span></div>
+    <h3 class="tarjeta__titulo">CyberGuard — Auditor de HTTP Headers &amp; CSP</h3>
+    <p class="tarjeta__desc">Advanced HTTP Headers &amp; CSP Security Intelligence Engine</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://proyecto-serio.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación CyberGuard — Auditor de HTTP Headers &amp; CSP (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+<article class="tarjeta" data-tags="finanzas-egresados" data-titulo="gestor de presupuesto para estudiantes" data-descr="controla tus finanzas, alcanza tus metas.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/thiago-r-2.webp" alt="Captura de la aplicación Gestor de Presupuesto para Estudiantes" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Finanzas/Egresados</span></div>
+    <h3 class="tarjeta__titulo">Gestor de Presupuesto para Estudiantes</h3>
+    <p class="tarjeta__desc">Controla tus finanzas, alcanza tus metas.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://proyecto-21-eight.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Gestor de Presupuesto para Estudiantes (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="alumno" id="alumno-tomas-g" data-nombre="tomas g." tabindex="-1">
+  <div class="alumno__cabecera">
+    <div class="alumno__identidad">
+      <h2 class="alumno__nombre">Tomás G.</h2>
+      <a class="alumno__github" href="https://github.com/tomasgot123tyt" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Tomás G. (se abre en una pestaña nueva)"><svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="alumno__github-label">Perfil de GitHub</span></a>
+    </div>
+    <span class="alumno__conteo">2 producciones</span>
+  </div>
+  <div class="alumno__proyectos">
+<article class="tarjeta" data-tags="deportes" data-titulo="mundo futbol" data-descr="equipos de leyenda, posiciones y trivia">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/tomas-g-1.webp" alt="Captura de la aplicación Mundo Fútbol" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Deportes</span></div>
+    <h3 class="tarjeta__titulo">Mundo Fútbol</h3>
+    <p class="tarjeta__desc">Equipos de Leyenda, Posiciones y Trivia</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://web-futbol-topaz.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Mundo Fútbol (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+<article class="tarjeta" data-tags="seguridad" data-titulo="cifrado vigenere  el mensaje oculto" data-descr="descifra el enigma para revelar el secreto de vuestro reencuentro de graduacion.">
+  <div class="tarjeta__media">
+    <img class="tarjeta__img" src="assets/capturas/tomas-g-2.webp" alt="Captura de la aplicación Cifrado Vigenère — El Mensaje Oculto" loading="lazy" decoding="async" width="1440" height="900" />
+  </div>
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__tags"><span class="tag">Seguridad</span></div>
+    <h3 class="tarjeta__titulo">Cifrado Vigenère — El Mensaje Oculto</h3>
+    <p class="tarjeta__desc">Descifra el enigma para revelar el secreto de vuestro reencuentro de graduación.</p>
+    <div class="tarjeta__acciones">
+      <a class="btn btn--primario" href="https://cifrado-vigenere.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visitar la aplicación Cifrado Vigenère — El Mensaje Oculto (se abre en una pestaña nueva)">Visitar aplicación <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono"><path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+<!-- GALERIA:FIN -->
+    </div>
 
     <p id="sin-resultados" class="sin-resultados" hidden>
       No se encontraron producciones para tu búsqueda.
@@ -75,10 +666,10 @@
 
   <footer class="pie">
     <div class="contenedor">
-      <img class="pie__escudo" src="assets/escudo-colegio.png"
-           alt="Escudo del Colegio N.º 2 D.E. 1 Domingo Faustino Sarmiento"
+      <img class="pie__escudo" src="assets/escudo-colegio.png" alt=""
            width="322" height="341" loading="lazy" />
       <p>Colegio N.º 2 D.E. 1 «Domingo Faustino Sarmiento»</p>
+      <p class="pie__sitio">Portfolio de producciones estudiantiles</p>
       <p>Desarrollo de aplicaciones · Ciclo lectivo 2026</p>
       <p class="pie__nota">
         Portfolio estático · Sólo se publica el nombre de pila e inicial del apellido de cada estudiante.
@@ -86,48 +677,6 @@
       <p class="pie__autor">by: <span>maximilian0.eth</span></p>
     </div>
   </footer>
-
-  <template id="tpl-alumno">
-    <section class="alumno" tabindex="-1">
-      <div class="alumno__cabecera">
-        <div class="alumno__identidad">
-          <h2 class="alumno__nombre"></h2>
-          <a class="alumno__github" target="_blank" rel="noopener noreferrer">
-            <svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-              <path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/>
-            </svg>
-            <span class="alumno__github-label"></span>
-          </a>
-        </div>
-        <span class="alumno__conteo"></span>
-      </div>
-      <div class="alumno__proyectos"></div>
-    </section>
-  </template>
-
-  <template id="tpl-proyecto">
-    <article class="tarjeta">
-      <div class="tarjeta__media">
-        <img class="tarjeta__img" alt="" loading="lazy" decoding="async" width="1440" height="900" />
-      </div>
-      <div class="tarjeta__cuerpo">
-        <h3 class="tarjeta__titulo"></h3>
-        <p class="tarjeta__desc"></p>
-        <div class="tarjeta__acciones">
-          <a class="btn btn--primario" target="_blank" rel="noopener noreferrer">
-            Visitar aplicación
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono">
-              <path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </a>
-          <a class="btn btn--codigo" target="_blank" rel="noopener noreferrer" hidden>
-            Código fuente
-          </a>
-        </div>
-      </div>
-    </article>
-  </template>
 
   <script src="js/app.js" defer></script>
 </body>

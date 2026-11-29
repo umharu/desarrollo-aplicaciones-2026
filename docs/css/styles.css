@@ -340,6 +340,11 @@ a { color: var(--azul-claro); }
   color: var(--texto-tenue);
   font-size: 0.92rem;
   flex: 1;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
 }
 
 .tarjeta__acciones {
@@ -444,3 +449,70 @@ a { color: var(--azul-claro); }
     to { opacity: 1; transform: none; }
   }
 }
+
+/* --------------------- Mejora progresiva (JS) --------------------------- */
+
+/* El buscador y los filtros sólo se muestran si hay JavaScript. Sin JS,
+   la galería se ve completa con todos los proyectos. */
+.js-only { display: none; }
+html.js .buscador.js-only { display: block; }
+html.js .filtros.js-only { display: flex; }
+
+/* Subtítulo del contador de GitHub (desglose perfiles/repos). */
+.stat__sub {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.72rem;
+  color: var(--texto-tenue);
+  letter-spacing: 0.02em;
+}
+
+/* ------------------------------ Filtros -------------------------------- */
+
+.filtros {
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 1.6rem;
+}
+.filtro {
+  font-family: "Inter", sans-serif;
+  font-size: 0.85rem;
+  color: var(--texto-tenue);
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+  transition: color var(--anim), border-color var(--anim), background var(--anim);
+}
+.filtro:hover,
+.filtro:focus-visible {
+  color: var(--texto);
+  border-color: var(--violeta);
+}
+.filtro.is-active {
+  color: #fff;
+  border-color: transparent;
+  background: linear-gradient(100deg, var(--azul), var(--violeta));
+}
+
+/* -------------------------- Tags en tarjeta ---------------------------- */
+
+.tarjeta__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.1rem;
+}
+.tarjeta__tags .tag {
+  font-size: 0.7rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--azul-claro);
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  border-radius: 999px;
+  padding: 0.15rem 0.55rem;
+}
+
+[hidden] { display: none !important; }
