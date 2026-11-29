@@ -1,0 +1,23 @@
+# Fuente de datos original (no versionar: puede regenerarse / revisarse aparte)
+producciones-2026.json
+producciones-final-2026.json
+
+# Entorno virtual de Python
+.venv/
+venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Playwright
+.playwright/
+playwright-report/
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

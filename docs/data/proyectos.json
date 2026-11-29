@@ -1,0 +1,509 @@
+{
+  "titulo": "Desarrollo de aplicaciones 2026",
+  "subtitulo": "Portfolio de producciones estudiantiles",
+  "generado": "2026-11-29",
+  "estadisticas": {
+    "alumnos": 17,
+    "aplicaciones": 26,
+    "github": 18,
+    "ciclo": 2026
+  },
+  "alumnos": [
+    {
+      "alumno": "Aaron P.",
+      "slug": "aaron-p",
+      "github_perfil": "https://github.com/aaronperez10",
+      "github": [
+        {
+          "url": "https://github.com/aaronperez10",
+          "tipo": "perfil",
+          "usuario": "aaronperez10"
+        }
+      ],
+      "cantidad_producciones": 2,
+      "producciones": [
+        {
+          "id": "aaron-p-1",
+          "titulo": "UEFA Champions League - Partidos y Resultados",
+          "descripcion": "Temporada 2026/27 • Fase de Liga",
+          "url": "https://proyecto-champions.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/aaron-p-1.webp",
+          "captura_ok": true
+        },
+        {
+          "id": "aaron-p-2",
+          "titulo": "FuturoPro - Dashboard para Egresados",
+          "descripcion": "Gestión Financiera & Planificador para Egresados",
+          "url": "https://proyecto-solucion-trabajo.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/aaron-p-2.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Agustin A.",
+      "slug": "agustin-a",
+      "github_perfil": "https://github.com/AgusMessi",
+      "github": [
+        {
+          "url": "https://github.com/AgusMessi",
+          "tipo": "perfil",
+          "usuario": "AgusMessi"
+        }
+      ],
+      "cantidad_producciones": 2,
+      "producciones": [
+        {
+          "id": "agustin-a-1",
+          "titulo": "GastoFácil - Control de Gastos",
+          "descripcion": "Controla tus gastos, vive tranquilo",
+          "url": "https://trabajo-12-11.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/agustin-a-1.webp",
+          "captura_ok": true
+        },
+        {
+          "id": "agustin-a-2",
+          "titulo": "Simulador de Independencia y Presupuesto | Egresados de Secundaria",
+          "descripcion": "Guía práctica y financiera para egresados de secundaria",
+          "url": "https://proyecto-vercel-chi-ochre.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/agustin-a-2.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Aron S.",
+      "slug": "aron-s",
+      "github_perfil": "https://github.com/Aron-23",
+      "github": [
+        {
+          "url": "https://github.com/Aron-23",
+          "tipo": "perfil",
+          "usuario": "Aron-23"
+        }
+      ],
+      "cantidad_producciones": 1,
+      "producciones": [
+        {
+          "id": "aron-s-1",
+          "titulo": "GameZone | Gaming Community & Hub",
+          "descripcion": "Explora los mejores videojuegos del momento, mantente al día con las últimas noticias y guarda tus títulos favoritos en un solo lugar.",
+          "url": "https://trabajo-final-3-11-hq24.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/aron-s-1.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Artem M.",
+      "slug": "artem-m",
+      "github_perfil": "https://github.com/Foxtrot-Kilo",
+      "github": [
+        {
+          "url": "https://github.com/Foxtrot-Kilo",
+          "tipo": "perfil",
+          "usuario": "Foxtrot-Kilo"
+        }
+      ],
+      "cantidad_producciones": 1,
+      "producciones": [
+        {
+          "id": "artem-m-1",
+          "titulo": "DESPEJÁ // Consola de Descompresión Mental",
+          "descripcion": "Escribí todo lo que te genera resistencia en un solo bloque. El sistema lo separa y dosifica.",
+          "url": "https://despeja-proyecto-final.vercel.app",
+          "codigo": null,
+          "captura": "assets/capturas/artem-m-1.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Axel Y.",
+      "slug": "axel-y",
+      "github_perfil": "https://github.com/axely687",
+      "github": [
+        {
+          "url": "https://github.com/axely687",
+          "tipo": "perfil",
+          "usuario": "axely687"
+        }
+      ],
+      "cantidad_producciones": 1,
+      "producciones": [
+        {
+          "id": "axel-y-1",
+          "titulo": "Mente en Equilibrio | Bienestar Emocional",
+          "descripcion": "Domingo, 29 de noviembre",
+          "url": "https://12-11-wheat.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/axel-y-1.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Ezequiel A.",
+      "slug": "ezequiel-a",
+      "github_perfil": "https://github.com/ezequielmessi123",
+      "github": [
+        {
+          "url": "https://github.com/ezequielmessi123",
+          "tipo": "perfil",
+          "usuario": "ezequielmessi123"
+        }
+      ],
+      "cantidad_producciones": 2,
+      "producciones": [
+        {
+          "id": "ezequiel-a-1",
+          "titulo": "Radiografía del Mercado de Pases y Devaluación",
+          "descripcion": "Análisis comparativo de transferencias al exterior (2014 - 2024)",
+          "url": "https://trabajofinal-murex.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/ezequiel-a-1.webp",
+          "captura_ok": true
+        },
+        {
+          "id": "ezequiel-a-2",
+          "titulo": "🎓 Gestor de Egresados - Control Financiero",
+          "descripcion": "Viaje de fin de curso, cena, fiesta y eventos 🎓✨",
+          "url": "https://trabajo-practico-cyan-ten.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/ezequiel-a-2.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Genesis P.",
+      "slug": "genesis-p",
+      "github_perfil": "https://github.com/genesisnoeliapeche737-sudo",
+      "github": [
+        {
+          "url": "https://github.com/genesisnoeliapeche737-sudo/que-cocino-hoy",
+          "tipo": "codigo",
+          "repo": "que-cocino-hoy",
+          "usuario": "genesisnoeliapeche737-sudo"
+        },
+        {
+          "url": "https://github.com/genesisnoeliapeche737-sudo",
+          "tipo": "perfil",
+          "usuario": "genesisnoeliapeche737-sudo"
+        }
+      ],
+      "cantidad_producciones": 2,
+      "producciones": [
+        {
+          "id": "genesis-p-1",
+          "titulo": "¿Qué Cocino Hoy?",
+          "descripcion": "Encontrá recetas con los ingredientes que ya tenés en tu cocina.",
+          "url": "https://que-cocino-hoy-ruby.vercel.app/",
+          "codigo": "https://github.com/genesisnoeliapeche737-sudo/que-cocino-hoy",
+          "captura": "assets/capturas/genesis-p-1.webp",
+          "captura_ok": true
+        },
+        {
+          "id": "genesis-p-2",
+          "titulo": "Mi Ruta Académica | Planificador de estudios",
+          "descripcion": "Organizá carreras, cursos, inscripciones y tareas de estudio en un solo lugar.",
+          "url": "https://planificador-estudios-planificador.vercel.app",
+          "codigo": null,
+          "captura": "assets/capturas/genesis-p-2.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Guido C.",
+      "slug": "guido-c",
+      "github_perfil": "https://github.com/cguidoleonardo-lang",
+      "github": [
+        {
+          "url": "https://github.com/cguidoleonardo-lang",
+          "tipo": "perfil",
+          "usuario": "cguidoleonardo-lang"
+        }
+      ],
+      "cantidad_producciones": 2,
+      "producciones": [
+        {
+          "id": "guido-c-1",
+          "titulo": "Reanudar — Tu espacio de trabajo",
+          "descripcion": "Reanudar: tu espacio para organizar y retomar tu trabajo.",
+          "url": "https://reanudar-app.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/guido-c-1.webp",
+          "captura_ok": true
+        },
+        {
+          "id": "guido-c-2",
+          "titulo": "UniPrep - Preparación Universitaria Integral",
+          "descripcion": "Tu plataforma de éxito universitario",
+          "url": "https://uniprep-fawn.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/guido-c-2.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Lautaro C.",
+      "slug": "lautaro-c",
+      "github_perfil": "https://github.com/coaquiralautaro472-coder",
+      "github": [
+        {
+          "url": "https://github.com/coaquiralautaro472-coder",
+          "tipo": "perfil",
+          "usuario": "coaquiralautaro472-coder"
+        }
+      ],
+      "cantidad_producciones": 1,
+      "producciones": [
+        {
+          "id": "lautaro-c-1",
+          "titulo": "Primer Empleo | Guía y Herramientas para Recién Egresados",
+          "descripcion": "Plataforma interactiva para la inserción laboral de jóvenes recién egresados de la escuela secundaria: generador de CV en vivo, simulador de entrevistas, checklist y portal de vac…",
+          "url": "https://lautarocoaquira.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/lautaro-c-1.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Liz P.",
+      "slug": "liz-p",
+      "github_perfil": "https://github.com/portilloliz817-spec",
+      "github": [
+        {
+          "url": "https://github.com/portilloliz817-spec",
+          "tipo": "perfil",
+          "usuario": "portilloliz817-spec"
+        }
+      ],
+      "cantidad_producciones": 2,
+      "producciones": [
+        {
+          "id": "liz-p-1",
+          "titulo": "STAR HAIR SALON | Elegancia y Estilo",
+          "descripcion": "En STAR HAIR SALON nos dedicamos a cuidar tu cabello con los mejores tratamientos y profesionales.",
+          "url": "https://trabajado-practico.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/liz-p-1.webp",
+          "captura_ok": true
+        },
+        {
+          "id": "liz-p-2",
+          "titulo": "BalanceU | Planificador de Horarios & Balance Estudio-Trabajo-Vida",
+          "descripcion": "Planificador de Horarios & Balance Estudio-Trabajo-Vida",
+          "url": "https://proyecto-212.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/liz-p-2.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Maximo P.",
+      "slug": "maximo-p",
+      "github_perfil": "https://github.com/maximo10perelli-tech",
+      "github": [
+        {
+          "url": "https://github.com/maximo10perelli-tech",
+          "tipo": "perfil",
+          "usuario": "maximo10perelli-tech"
+        }
+      ],
+      "cantidad_producciones": 2,
+      "producciones": [
+        {
+          "id": "maximo-p-1",
+          "titulo": "Copa Sudamericana 2024 | Dashboard Interactivo",
+          "descripcion": "Cuadro completo, estadísticas avanzadas y goleadores de la fase final",
+          "url": "https://trabajofinal-khaki-eight.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/maximo-p-1.webp",
+          "captura_ok": true
+        },
+        {
+          "id": "maximo-p-2",
+          "titulo": "Guía Profesional: LinkedIn + GitHub para Egresados Técnicos",
+          "descripcion": "",
+          "url": "https://trabajo-practico-23-10.vercel.app/",
+          "codigo": null,
+          "captura": null,
+          "captura_ok": false
+        }
+      ]
+    },
+    {
+      "alumno": "Mia A.",
+      "slug": "mia-a",
+      "github_perfil": "https://github.com/micolaxaaaamor-pixel",
+      "github": [
+        {
+          "url": "https://github.com/micolaxaaaamor-pixel",
+          "tipo": "perfil",
+          "usuario": "micolaxaaaamor-pixel"
+        }
+      ],
+      "cantidad_producciones": 1,
+      "producciones": [
+        {
+          "id": "mia-a-1",
+          "titulo": "Galería de Arte | Cuadros Hechos a Mano",
+          "descripcion": "Colección exclusiva de cuadros pintados a mano. Arte único para espacios con personalidad.",
+          "url": "https://proyecto-cuadros.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/mia-a-1.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Miguel C.",
+      "slug": "miguel-c",
+      "github_perfil": "https://github.com/miguee019",
+      "github": [
+        {
+          "url": "https://github.com/miguee019",
+          "tipo": "perfil",
+          "usuario": "miguee019"
+        }
+      ],
+      "cantidad_producciones": 1,
+      "producciones": [
+        {
+          "id": "miguel-c-1",
+          "titulo": "EduPlanner - Planificador Académico Inteligente",
+          "descripcion": "Organiza tus clases, mantén el control de tus tareas y calcula tu rendimiento académico.",
+          "url": "https://proyecto-final-seven-flame.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/miguel-c-1.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Sarah L.",
+      "slug": "sarah-l",
+      "github_perfil": "https://github.com/Sahilytech",
+      "github": [
+        {
+          "url": "https://github.com/Sahilytech",
+          "tipo": "perfil",
+          "usuario": "Sahilytech"
+        }
+      ],
+      "cantidad_producciones": 1,
+      "producciones": [
+        {
+          "id": "sarah-l-1",
+          "titulo": "DEStraba — Tu vida, sin vueltas | Asistencia y Defensa del Consumidor Argentina",
+          "descripcion": "Plataforma ciudadana para resolver problemas cotidianos en Argentina: defensa del consumidor, aumentos indebidos, cortes de servicio, estafas virtuales y garantías.",
+          "url": "https://destraba-argentina.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/sarah-l-1.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Steven A.",
+      "slug": "steven-a",
+      "github_perfil": null,
+      "github": [
+        {
+          "url": "https://github.com/arevalossteven659-debug/Stivi",
+          "tipo": "codigo",
+          "repo": "Stivi",
+          "usuario": "arevalossteven659-debug"
+        }
+      ],
+      "cantidad_producciones": 1,
+      "producciones": [
+        {
+          "id": "steven-a-1",
+          "titulo": "UniRoom - Alquileres y Roomies para Estudiantes",
+          "descripcion": "La plataforma líder para estudiantes universitarios que buscan comodidad y la mejor convivencia.",
+          "url": "https://stivi.vercel.app",
+          "codigo": "https://github.com/arevalossteven659-debug/Stivi",
+          "captura": "assets/capturas/steven-a-1.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Thiago R.",
+      "slug": "thiago-r",
+      "github_perfil": "https://github.com/thiago9878-del",
+      "github": [
+        {
+          "url": "https://github.com/thiago9878-del",
+          "tipo": "perfil",
+          "usuario": "thiago9878-del"
+        }
+      ],
+      "cantidad_producciones": 2,
+      "producciones": [
+        {
+          "id": "thiago-r-1",
+          "titulo": "CyberGuard Enterprise // Advanced HTTP Headers & CSP Auditor",
+          "descripcion": "Advanced HTTP Headers & CSP Security Intelligence Engine",
+          "url": "https://proyecto-serio.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/thiago-r-1.webp",
+          "captura_ok": true
+        },
+        {
+          "id": "thiago-r-2",
+          "titulo": "Gestor de Presupuesto para Estudiantes",
+          "descripcion": "Controla tus finanzas, alcanza tus metas.",
+          "url": "https://proyecto-21-eight.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/thiago-r-2.webp",
+          "captura_ok": true
+        }
+      ]
+    },
+    {
+      "alumno": "Tomás G.",
+      "slug": "tomas-g",
+      "github_perfil": "https://github.com/tomasgot123tyt",
+      "github": [
+        {
+          "url": "https://github.com/tomasgot123tyt",
+          "tipo": "perfil",
+          "usuario": "tomasgot123tyt"
+        }
+      ],
+      "cantidad_producciones": 2,
+      "producciones": [
+        {
+          "id": "tomas-g-1",
+          "titulo": "Mundo Fútbol | Pasión, Estadísticas y Trivia",
+          "descripcion": "Equipos de Leyenda, Posiciones y Trivia",
+          "url": "https://web-futbol-topaz.vercel.app",
+          "codigo": null,
+          "captura": "assets/capturas/tomas-g-1.webp",
+          "captura_ok": true
+        },
+        {
+          "id": "tomas-g-2",
+          "titulo": "Desafío Egresados 2026 - El Mensaje Oculto",
+          "descripcion": "Descifra el enigma para revelar el secreto de vuestro reencuentro de graduación.",
+          "url": "https://cifrado-vigenere.vercel.app/",
+          "codigo": null,
+          "captura": "assets/capturas/tomas-g-2.webp",
+          "captura_ok": true
+        }
+      ]
+    }
+  ]
+}

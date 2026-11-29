@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de producciones estudiantiles de la materia Desarrollo de aplicaciones, ciclo lectivo 2026." />
+  <meta name="color-scheme" content="dark" />
+  <title>Desarrollo de aplicaciones 2026 · Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="contenedor hero__inner">
+      <img class="hero__escudo" src="assets/escudo-colegio.png"
+           alt="Escudo del Colegio N.º 2 D.E. 1 Domingo Faustino Sarmiento"
+           width="322" height="341" />
+      <p class="hero__eyebrow">Materia · Desarrollo de aplicaciones</p>
+      <h1 class="hero__titulo">Desarrollo de aplicaciones <span>2026</span></h1>
+      <p class="hero__subtitulo">Portfolio de producciones estudiantiles</p>
+      <p class="hero__intro">
+        Una muestra del <strong>aprendizaje</strong>, la <strong>creatividad</strong> y la
+        <strong>resolución de problemas</strong> de las y los estudiantes: aplicaciones web
+        reales, pensadas, programadas y desplegadas con herramientas digitales, desde la idea
+        hasta la producción.
+      </p>
+
+      <section class="stats" id="estadisticas" aria-label="Estadísticas del portfolio">
+        <div class="stat">
+          <span class="stat__num" id="stat-alumnos">—</span>
+          <span class="stat__label">Alumnos</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" id="stat-apps">—</span>
+          <span class="stat__label">Aplicaciones desplegadas</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" id="stat-github">—</span>
+          <span class="stat__label">Enlaces de GitHub</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" id="stat-ciclo">2026</span>
+          <span class="stat__label">Ciclo lectivo</span>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <div class="barra-busqueda">
+      <div class="buscador">
+        <svg class="buscador__icono" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M21 21l-4.3-4.3m1.8-5.2a7 7 0 11-14 0 7 7 0 0114 0z"
+                fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <input type="search" id="busqueda" autocomplete="off"
+               placeholder="Buscar por alumno o proyecto…"
+               aria-label="Buscar por nombre de alumno o proyecto" />
+      </div>
+      <p class="contador" id="contador" role="status" aria-live="polite"></p>
+    </div>
+
+    <div id="galeria" class="galeria" aria-live="polite"></div>
+
+    <p id="sin-resultados" class="sin-resultados" hidden>
+      No se encontraron producciones para tu búsqueda.
+    </p>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <img class="pie__escudo" src="assets/escudo-colegio.png"
+           alt="Escudo del Colegio N.º 2 D.E. 1 Domingo Faustino Sarmiento"
+           width="322" height="341" loading="lazy" />
+      <p>Colegio N.º 2 D.E. 1 «Domingo Faustino Sarmiento»</p>
+      <p>Desarrollo de aplicaciones · Ciclo lectivo 2026</p>
+      <p class="pie__nota">
+        Portfolio estático · Sólo se publica el nombre de pila e inicial del apellido de cada estudiante.
+      </p>
+      <p class="pie__autor">by: <span>maximilian0.eth</span></p>
+    </div>
+  </footer>
+
+  <template id="tpl-alumno">
+    <section class="alumno" tabindex="-1">
+      <div class="alumno__cabecera">
+        <div class="alumno__identidad">
+          <h2 class="alumno__nombre"></h2>
+          <a class="alumno__github" target="_blank" rel="noopener noreferrer">
+            <svg class="alumno__github-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <path fill="currentColor" fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 012-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/>
+            </svg>
+            <span class="alumno__github-label"></span>
+          </a>
+        </div>
+        <span class="alumno__conteo"></span>
+      </div>
+      <div class="alumno__proyectos"></div>
+    </section>
+  </template>
+
+  <template id="tpl-proyecto">
+    <article class="tarjeta">
+      <div class="tarjeta__media">
+        <img class="tarjeta__img" alt="" loading="lazy" decoding="async" width="1440" height="900" />
+      </div>
+      <div class="tarjeta__cuerpo">
+        <h3 class="tarjeta__titulo"></h3>
+        <p class="tarjeta__desc"></p>
+        <div class="tarjeta__acciones">
+          <a class="btn btn--primario" target="_blank" rel="noopener noreferrer">
+            Visitar aplicación
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="btn__icono">
+              <path d="M7 17L17 7M17 7H8M17 7v9" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a class="btn btn--codigo" target="_blank" rel="noopener noreferrer" hidden>
+            Código fuente
+          </a>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
