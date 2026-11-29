@@ -7,17 +7,19 @@
 
 ---
 
-## 1. Copa Sudamericana 2024 | Dashboard Interactivo
+## 1. Copa Sudamericana — Dashboard
 
-![Captura de Copa Sudamericana 2024 | Dashboard Interactivo](../../docs/assets/capturas/maximo-p-1.webp)
+![Captura de Copa Sudamericana — Dashboard](../../docs/assets/capturas/maximo-p-1.webp)
 
 Cuadro completo, estadísticas avanzadas y goleadores de la fase final
 
 - 🔗 **Aplicación:** [https://trabajofinal-khaki-eight.vercel.app/](https://trabajofinal-khaki-eight.vercel.app/)
 
-## 2. Guía Profesional: LinkedIn + GitHub para Egresados Técnicos
+## 2. Guía LinkedIn + GitHub para Egresados
 
 _Captura no disponible._
+
+Guía con pautas para construir los perfiles profesionales de LinkedIn y GitHub, orientada a egresados técnicos.
 
 - 🔗 **Aplicación:** [https://trabajo-practico-23-10.vercel.app/](https://trabajo-practico-23-10.vercel.app/)
 

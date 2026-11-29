@@ -42,6 +42,10 @@ DIR_DATOS_WEB = DIR_DOCS / "data"
 DIR_CAPTURAS = DIR_DOCS / "assets" / "capturas"
 DIR_PROYECTOS = RAIZ / "proyectos"
 
+# Datos curados a mano (editable, versionado): overrides de título, descripción,
+# tags, repositorio y captura por producción (ver curado.json en la raíz).
+ARCHIVO_CURADO = RAIZ / "curado.json"
+
 # Datos derivados que genera la canalización.
 ARCHIVO_CAPTURAS_META = DIR_DATOS_WEB / "capturas.json"   # metadatos de capturas
 ARCHIVO_PORTFOLIO = DIR_DATOS_WEB / "proyectos.json"      # modelo final del sitio
@@ -166,7 +170,17 @@ def procesar() -> list[dict[str, Any]]:
         github = [_clasificar_github(u) for u in github_urls]
         repos = [g for g in github if g["tipo"] == "codigo"]
         perfiles = [g for g in github if g["tipo"] == "perfil"]
-        github_perfil = perfiles[0]["url"] if perfiles else None
+        if perfiles:
+            github_perfil = perfiles[0]["url"]
+            github_perfil_derivado = False
+        elif repos:
+            # Sin enlace de perfil: se deriva desde el repositorio
+            # (github.com/usuario/repo → github.com/usuario) sólo para mostrar.
+            github_perfil = f"https://github.com/{repos[0]['usuario']}"
+            github_perfil_derivado = True
+        else:
+            github_perfil = None
+            github_perfil_derivado = False
 
         vercel_urls = _dedup_preservando_orden(registro.get("vercel", []) or [])
         producciones = []
@@ -189,6 +203,7 @@ def procesar() -> list[dict[str, Any]]:
                 "slug": slug_alumno,
                 "github": github,
                 "github_perfil": github_perfil,
+                "github_perfil_derivado": github_perfil_derivado,
                 "producciones": producciones,
                 "cantidad_producciones": len(producciones),
             }
@@ -202,10 +217,14 @@ def calcular_estadisticas(alumnos: list[dict[str, Any]]) -> dict[str, int]:
     cantidad_alumnos = len(alumnos)
     cantidad_apps = sum(a["cantidad_producciones"] for a in alumnos)
     cantidad_github = sum(len(a["github"]) for a in alumnos)
+    perfiles = sum(1 for a in alumnos for g in a["github"] if g["tipo"] == "perfil")
+    repos = sum(1 for a in alumnos for g in a["github"] if g["tipo"] == "codigo")
     return {
         "alumnos": cantidad_alumnos,
         "aplicaciones": cantidad_apps,
         "github": cantidad_github,
+        "github_perfiles": perfiles,
+        "github_repos": repos,
         "ciclo": CICLO_LECTIVO,
     }
 
@@ -215,6 +234,18 @@ def cargar_capturas_meta() -> dict[str, dict[str, Any]]:
     if ARCHIVO_CAPTURAS_META.exists():
         with ARCHIVO_CAPTURAS_META.open(encoding="utf-8") as fh:
             return json.load(fh)
+    return {}
+
+
+def cargar_curado() -> dict[str, dict[str, Any]]:
+    """Carga los datos curados a mano por producción (si existen).
+
+    Las claves que empiezan con '_' son comentarios y se ignoran.
+    """
+    if ARCHIVO_CURADO.exists():
+        with ARCHIVO_CURADO.open(encoding="utf-8") as fh:
+            datos = json.load(fh)
+        return {k: v for k, v in datos.items() if not k.startswith("_")}
     return {}
 
 

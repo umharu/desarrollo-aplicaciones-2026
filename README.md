@@ -397,9 +397,16 @@ python scripts/capturar_webs.py            # captura lo que falte
 python scripts/capturar_webs.py --force    # recaptura todo
 ```
 
-**`scripts/generar_portfolio.py`** — combina el modelo normalizado con los
-metadatos de las capturas y escribe `docs/data/proyectos.json`, único archivo de
-datos que consume el frontend.
+**`scripts/generar_portfolio.py`** — combina el modelo normalizado, los metadatos
+de las capturas y los **datos curados** (`curado.json`), y produce dos salidas:
+
+- `docs/data/proyectos.json` — modelo de datos del sitio.
+- El **pre-render** de `docs/index.html`: inyecta estadísticas, contador, filtros
+  y galería ya escritos en el HTML, de modo que la página **se ve completa sin
+  JavaScript**. El JS queda como mejora (búsqueda y filtros por categoría).
+
+**`curado.json`** (raíz, editable a mano) — overlay por producción con prioridad
+sobre lo auto-extraído: `titulo`, `descripcion`, `url_repo`, `tags` y `captura`.
 
 **`scripts/generar_documentacion.py`** — genera el catálogo
 [`PRODUCCIONES.md`](PRODUCCIONES.md), un README por alumno en `proyectos/`, y
@@ -419,12 +426,16 @@ reales:
 - Tarjetas con **captura real** de cada aplicación, título y descripción.
 - Enlaces a la **aplicación en Vercel** y al **código en GitHub** (perfil, o
   repositorio cuando la correspondencia es conocida), que abren en pestaña nueva.
-- **Estadísticas dinámicas** y **buscador** por nombre de alumno o proyecto, con
-  **contador de resultados** en vivo.
+- **Estadísticas** (con desglose de perfiles y repositorios), **buscador** por
+  nombre de alumno o proyecto y **filtros por categoría** (tags), con **contador
+  de resultados** en vivo.
+- **Funciona sin JavaScript:** el contenido viene pre-renderizado; el JS es sólo
+  una mejora (buscador y filtros, ocultos si no hay JS).
 - **Imagen alternativa** cuando no se pudo generar una captura.
+- **Open Graph / Twitter Card** para una vista previa correcta al compartir el enlace.
 - Diseño **responsive** (escritorio, tablet y teléfono) y atención a la
   **accesibilidad** (textos alternativos, `rel="noopener"`, jerarquía de
-  encabezados, `lang="es"`, enlace para saltar al contenido).
+  encabezados, foco visible, contraste AA, `lang="es"`, enlace para saltar al contenido).
 
 ### Estadísticas actuales
 
@@ -484,12 +495,13 @@ desarrollo-aplicaciones-2026/
 ├── README.md                     ← documentación técnica del proyecto (este archivo)
 ├── PRODUCCIONES.md               ← catálogo de producciones (generado)
 ├── CLAUDE.md                     ← contexto, convenciones y restricciones de privacidad
+├── curado.json                   ← datos curados por proyecto (título, descripción, tags…)
 ├── requirements.txt              ← dependencias de Python
 ├── .gitignore
 ├── scripts/                      ← automatización (Python)
 │   ├── comun.py                  ← procesamiento y modelo de datos
 │   ├── capturar_webs.py          ← capturas con Playwright
-│   ├── generar_portfolio.py      ← datos del sitio (docs/data/proyectos.json)
+│   ├── generar_portfolio.py      ← datos del sitio + pre-render de index.html
 │   └── generar_documentacion.py  ← catálogo y READMEs por alumno
 ├── documentacion/                ← documentación del proceso de extracción
 │   ├── classroom/
@@ -510,6 +522,7 @@ desarrollo-aplicaciones-2026/
     ├── data/proyectos.json       ← datos derivados (generado)
     └── assets/
         ├── escudo-colegio.png
+        ├── og-image.png          ← social card (Open Graph)
         ├── placeholder.svg       ← imagen alternativa
         └── capturas/             ← capturas de las aplicaciones de los alumnos
 ```
@@ -560,6 +573,19 @@ repositorio en GitHub, hacer `push` y habilitar **GitHub Pages** sobre la rama
 **Etapas automatizadas:** extracción, procesamiento, capturas y generación de
 datos y documentación. **Etapas con intervención humana:** revisión del JSON,
 control de las capturas y autorización de la publicación.
+
+### Cómo agregar un alumno o proyecto
+
+1. Agregar el alumno y sus enlaces al JSON de origen (`producciones-final-2026.json`).
+2. (Opcional) Generar la captura: `python scripts/capturar_webs.py` (sólo captura
+   lo que falte; `--force` para rehacer). Las imágenes son WebP optimizado; si se
+   quisieran más livianas para las tarjetas, pueden reducirse a ~800 px de ancho.
+3. Curar el proyecto en `curado.json` (clave = id de la producción, p. ej.
+   `aaron-p-3`): `titulo`, `descripcion`, `tags`, y opcionalmente `url_repo` y
+   `captura`. Las categorías de `tags` disponibles alimentan los filtros.
+4. Regenerar: `python scripts/generar_portfolio.py` (datos + pre-render de
+   `index.html`) y `python scripts/generar_documentacion.py` (catálogo y READMEs).
+5. Revisar localmente con JavaScript activado y desactivado, y en móvil.
 
 ## 10. Privacidad y tratamiento de datos
 

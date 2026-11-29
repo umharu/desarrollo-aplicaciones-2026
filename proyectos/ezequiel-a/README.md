@@ -7,17 +7,17 @@
 
 ---
 
-## 1. Radiografía del Mercado de Pases y Devaluación
+## 1. Radiografía del Mercado de Pases
 
-![Captura de Radiografía del Mercado de Pases y Devaluación](../../docs/assets/capturas/ezequiel-a-1.webp)
+![Captura de Radiografía del Mercado de Pases](../../docs/assets/capturas/ezequiel-a-1.webp)
 
 Análisis comparativo de transferencias al exterior (2014 - 2024)
 
 - 🔗 **Aplicación:** [https://trabajofinal-murex.vercel.app/](https://trabajofinal-murex.vercel.app/)
 
-## 2. 🎓 Gestor de Egresados - Control Financiero
+## 2. Gestor de Egresados — Control Financiero
 
-![Captura de 🎓 Gestor de Egresados - Control Financiero](../../docs/assets/capturas/ezequiel-a-2.webp)
+![Captura de Gestor de Egresados — Control Financiero](../../docs/assets/capturas/ezequiel-a-2.webp)
 
 Viaje de fin de curso, cena, fiesta y eventos 🎓✨
 

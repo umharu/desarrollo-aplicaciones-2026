@@ -7,11 +7,11 @@
 
 ---
 
-## 1. Mente en Equilibrio | Bienestar Emocional
+## 1. Mente en Equilibrio
 
-![Captura de Mente en Equilibrio | Bienestar Emocional](../../docs/assets/capturas/axel-y-1.webp)
+![Captura de Mente en Equilibrio](../../docs/assets/capturas/axel-y-1.webp)
 
-Domingo, 29 de noviembre
+Aplicación de bienestar emocional para el seguimiento del estado de ánimo.
 
 - 🔗 **Aplicación:** [https://12-11-wheat.vercel.app/](https://12-11-wheat.vercel.app/)
 

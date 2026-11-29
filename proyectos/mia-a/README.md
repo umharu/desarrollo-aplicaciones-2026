@@ -7,9 +7,9 @@
 
 ---
 
-## 1. Galería de Arte | Cuadros Hechos a Mano
+## 1. Galería de Arte — Cuadros Hechos a Mano
 
-![Captura de Galería de Arte | Cuadros Hechos a Mano](../../docs/assets/capturas/mia-a-1.webp)
+![Captura de Galería de Arte — Cuadros Hechos a Mano](../../docs/assets/capturas/mia-a-1.webp)
 
 Colección exclusiva de cuadros pintados a mano. Arte único para espacios con personalidad.
 

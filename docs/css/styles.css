@@ -340,6 +340,11 @@ a { color: var(--azul-claro); }
   color: var(--texto-tenue);
   font-size: 0.92rem;
   flex: 1;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
 }
 
 .tarjeta__acciones {
@@ -363,7 +368,7 @@ a { color: var(--azul-claro); }
 .btn__icono { width: 16px; height: 16px; }
 .btn--primario {
   color: #fff;
-  background: linear-gradient(100deg, var(--azul), var(--violeta));
+  background: linear-gradient(100deg, #2563eb, #7c3aed);
 }
 .btn--primario:hover,
 .btn--primario:focus-visible { transform: translateY(-2px); }
@@ -429,7 +434,9 @@ a { color: var(--azul-claro); }
 @media (max-width: 760px) {
   .stats { grid-template-columns: repeat(2, 1fr); }
   .barra-busqueda { flex-direction: column; align-items: stretch; }
-  .buscador { max-width: none; }
+  /* En columna, flex-basis aplica al alto: se resetea para que la caja de
+     búsqueda no quede de 320px de alto (el ícono quedaba "flotando"). */
+  .buscador { flex: 0 0 auto; max-width: none; }
 }
 
 @media (max-width: 420px) {
@@ -444,3 +451,131 @@ a { color: var(--azul-claro); }
     to { opacity: 1; transform: none; }
   }
 }
+
+/* --------------------- Mejora progresiva (JS) --------------------------- */
+
+/* El buscador y los filtros sólo se muestran si hay JavaScript. Sin JS,
+   la galería se ve completa con todos los proyectos. */
+.js-only { display: none; }
+html.js .buscador.js-only { display: block; }
+html.js .filtros.js-only { display: flex; }
+
+/* Subtítulo del contador de GitHub (desglose perfiles/repos). */
+.stat__sub {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.72rem;
+  color: var(--texto-tenue);
+  letter-spacing: 0.02em;
+}
+
+/* ------------------------------ Filtros -------------------------------- */
+
+.filtros {
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 1.6rem;
+}
+.filtro {
+  font-family: "Inter", sans-serif;
+  font-size: 0.85rem;
+  color: var(--texto-tenue);
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+  transition: color var(--anim), border-color var(--anim), background var(--anim);
+}
+.filtro:hover,
+.filtro:focus-visible {
+  color: var(--texto);
+  border-color: var(--violeta);
+}
+.filtro.is-active {
+  color: #fff;
+  border-color: transparent;
+  background: linear-gradient(100deg, #2563eb, #7c3aed);
+}
+
+/* -------------------------- Tags en tarjeta ---------------------------- */
+
+.tarjeta__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.1rem;
+}
+.tarjeta__tags .tag {
+  font-size: 0.7rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--azul-claro);
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  border-radius: 999px;
+  padding: 0.15rem 0.55rem;
+}
+
+[hidden] { display: none !important; }
+
+/* --------------------------- Sobre la materia -------------------------- */
+
+.sobre {
+  margin: clamp(2rem, 5vw, 3.2rem) 0 0;
+  padding: clamp(1.4rem, 3vw, 2rem);
+  background: linear-gradient(180deg, var(--superficie), var(--bg-2));
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+}
+.sobre__titulo {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(1.3rem, 3vw, 1.7rem);
+  margin: 0 0 0.8rem;
+}
+.sobre__texto {
+  margin: 0 0 1.3rem;
+  max-width: 70ch;
+  color: var(--texto-tenue);
+}
+.sobre__texto strong { color: var(--texto); }
+.sobre__etapas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  margin: 0 0 1.2rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: etapa;
+}
+.sobre__etapas .etapa {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--texto);
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+}
+.sobre__etapas .etapa::before {
+  counter-increment: etapa;
+  content: counter(etapa);
+  display: inline-grid;
+  place-items: center;
+  width: 1.3rem;
+  height: 1.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(100deg, #2563eb, #7c3aed);
+  border-radius: 50%;
+}
+.sobre__tools {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--texto-tenue);
+}
+.sobre__tools-label { color: var(--texto); font-weight: 600; }
