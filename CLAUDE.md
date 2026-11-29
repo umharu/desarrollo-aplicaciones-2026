@@ -31,6 +31,10 @@ Documentación del repositorio:
   - Estructura: lista de objetos `{ "alumno", "github": [...], "vercel": [...] }`.
   - **Excluido del control de versiones** (ver `.gitignore`).
   - Los datos y enlaces ya fueron verificados por el docente: se consideran correctos.
+- Datos curados (editables a mano, versionados):
+  - `curado.json` (raíz) — overlay por producción (clave = id, p. ej. `aaron-p-1`) con
+    prioridad sobre lo auto-extraído: `titulo`, `descripcion`, `tags`, `url_repo` (opc.)
+    y `captura` (opc.). `"revisar": true` marca items a confirmar por el docente.
 - Datos derivados (generados, versionables):
   - `docs/data/capturas.json` — metadatos de cada captura (título, descripción, archivo, estado).
   - `docs/data/proyectos.json` — modelo final que consume el frontend.
@@ -69,7 +73,7 @@ pip install -r requirements.txt
 playwright install chromium
 
 python scripts/capturar_webs.py          # 1) capturas  (docs/assets/capturas/ + capturas.json)
-python scripts/generar_portfolio.py      # 2) datos web (docs/data/proyectos.json)
+python scripts/generar_portfolio.py      # 2) datos web + pre-render de docs/index.html
 python scripts/generar_documentacion.py  # 3) PRODUCCIONES.md, READMEs por alumno y stats del README
 ```
 
@@ -88,7 +92,13 @@ python3 -m http.server 8000 --directory docs   # http://localhost:8000
   `PRODUCCIONES.md` y `proyectos/*/README.md`. El `README.md` es de **autoría manual**
   (salvo su bloque de estadísticas, actualizado por el generador).
 - Identificadores/slugs: `nombre-inicial` en minúsculas y sin acentos (`slugify`).
-- El frontend sólo lee `docs/data/proyectos.json`; no agrega lógica de datos.
+- **Render sin JS (pre-render):** `generar_portfolio.py` inyecta estadísticas,
+  contador, filtros y galería dentro de `docs/index.html` (entre marcadores
+  `<!-- STATS -->`, `<!-- CONTADOR -->`, `<!-- FILTROS -->`, `<!-- GALERIA -->`).
+  La página se ve completa sin JavaScript; `app.js` es sólo mejora (búsqueda y
+  filtros por tag, revelados con la clase `js` en `<html>`). No editar a mano las
+  zonas entre marcadores de `index.html`.
+- El frontend no hace `fetch`: toda la data va pre-renderizada en el HTML.
 - Ejecutar los scripts de Python de forma aislada (`python -I`) cuando se procesen datos.
 
 ## Privacidad y seguridad (obligatorio)
