@@ -516,3 +516,64 @@ html.js .filtros.js-only { display: flex; }
 }
 
 [hidden] { display: none !important; }
+
+/* --------------------------- Sobre la materia -------------------------- */
+
+.sobre {
+  margin: clamp(2rem, 5vw, 3.2rem) 0 0;
+  padding: clamp(1.4rem, 3vw, 2rem);
+  background: linear-gradient(180deg, var(--superficie), var(--bg-2));
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+}
+.sobre__titulo {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(1.3rem, 3vw, 1.7rem);
+  margin: 0 0 0.8rem;
+}
+.sobre__texto {
+  margin: 0 0 1.3rem;
+  max-width: 70ch;
+  color: var(--texto-tenue);
+}
+.sobre__texto strong { color: var(--texto); }
+.sobre__etapas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  margin: 0 0 1.2rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: etapa;
+}
+.sobre__etapas .etapa {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--texto);
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+}
+.sobre__etapas .etapa::before {
+  counter-increment: etapa;
+  content: counter(etapa);
+  display: inline-grid;
+  place-items: center;
+  width: 1.3rem;
+  height: 1.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(100deg, var(--azul), var(--violeta));
+  border-radius: 50%;
+}
+.sobre__tools {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--texto-tenue);
+}
+.sobre__tools-label { color: var(--texto); font-weight: 600; }
