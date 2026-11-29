@@ -17,4 +17,4 @@ Organiza tus clases, mantén el control de tus tareas y calcula tu rendimiento a
 
 ---
 
-_Documentación generada automáticamente. No editar manualmente._
+<p align="center">Made with love ❤️ by <strong>maximilian0.eth</strong></p>

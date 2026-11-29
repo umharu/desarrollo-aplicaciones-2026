@@ -17,4 +17,4 @@ Escribí todo lo que te genera resistencia en un solo bloque. El sistema lo sepa
 
 ---
 
-_Documentación generada automáticamente. No editar manualmente._
+<p align="center">Made with love ❤️ by <strong>maximilian0.eth</strong></p>

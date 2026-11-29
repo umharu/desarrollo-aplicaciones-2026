@@ -17,4 +17,4 @@ Colección exclusiva de cuadros pintados a mano. Arte único para espacios con p
 
 ---
 
-_Documentación generada automáticamente. No editar manualmente._
+<p align="center">Made with love ❤️ by <strong>maximilian0.eth</strong></p>

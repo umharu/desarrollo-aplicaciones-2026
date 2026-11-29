@@ -17,4 +17,4 @@ Domingo, 29 de noviembre
 
 ---
 
-_Documentación generada automáticamente. No editar manualmente._
+<p align="center">Made with love ❤️ by <strong>maximilian0.eth</strong></p>

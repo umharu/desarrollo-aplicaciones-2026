@@ -10,6 +10,10 @@ El proyecto pone en valor el **aprendizaje**, la **creatividad**, la
 **resolución de problemas** y el desarrollo de aplicaciones reales mediante
 herramientas digitales, desde la idea hasta el despliegue en producción.
 
+### 🌐 Sitio en vivo
+
+**https://umharu.github.io/desarrollo-aplicaciones-2026/**
+
 ## 🎯 Objetivos
 
 - Visibilizar y celebrar el trabajo realizado por cada estudiante.
@@ -82,8 +86,11 @@ en el README individual de cada alumno (ver índice) y en el portfolio web.
 
 ## 💻 Cómo visualizar el portfolio
 
-El sitio es estático (HTML, CSS y JavaScript) y vive en la carpeta `docs/`,
-lista para publicarse en **GitHub Pages**.
+El portfolio ya está publicado en **GitHub Pages**:
+
+👉 **https://umharu.github.io/desarrollo-aplicaciones-2026/**
+
+El sitio es estático (HTML, CSS y JavaScript) y vive en la carpeta `docs/`.
 
 ### Localmente
 
@@ -132,4 +139,4 @@ desarrollo-aplicaciones-2026/
 
 ---
 
-_Documentación generada automáticamente el 2026-11-29. No editar manualmente._
+<p align="center">Made with love ❤️ by <strong>maximilian0.eth</strong></p>

@@ -26,4 +26,4 @@ Organizá carreras, cursos, inscripciones y tareas de estudio en un solo lugar.
 
 ---
 
-_Documentación generada automáticamente. No editar manualmente._
+<p align="center">Made with love ❤️ by <strong>maximilian0.eth</strong></p>

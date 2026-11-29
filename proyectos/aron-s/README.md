@@ -17,4 +17,4 @@ Explora los mejores videojuegos del momento, mantente al día con las últimas n
 
 ---
 
-_Documentación generada automáticamente. No editar manualmente._
+<p align="center">Made with love ❤️ by <strong>maximilian0.eth</strong></p>

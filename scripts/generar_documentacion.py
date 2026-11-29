@@ -11,7 +11,6 @@ La documentación se regenera de forma determinista; no se edita a mano.
 from __future__ import annotations
 
 import sys
-from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -69,13 +68,12 @@ def generar_readme_alumno(alumno: dict) -> str:
         lineas.append("")
     lineas.append("---")
     lineas.append("")
-    lineas.append("_Documentación generada automáticamente. No editar manualmente._")
+    lineas.append("<p align=\"center\">Made with love ❤️ by <strong>maximilian0.eth</strong></p>")
     lineas.append("")
     return "\n".join(lineas)
 
 
 def generar_readme_principal(alumnos: list[dict], stats: dict) -> str:
-    hoy = date.today().isoformat()
     l = [
         "# Desarrollo de aplicaciones 2026",
         "",
@@ -88,6 +86,10 @@ def generar_readme_principal(alumnos: list[dict], stats: dict) -> str:
         "El proyecto pone en valor el **aprendizaje**, la **creatividad**, la",
         "**resolución de problemas** y el desarrollo de aplicaciones reales mediante",
         "herramientas digitales, desde la idea hasta el despliegue en producción.",
+        "",
+        "### 🌐 Sitio en vivo",
+        "",
+        "**https://umharu.github.io/desarrollo-aplicaciones-2026/**",
         "",
         "## 🎯 Objetivos",
         "",
@@ -135,8 +137,11 @@ def generar_readme_principal(alumnos: list[dict], stats: dict) -> str:
         "",
         "## 💻 Cómo visualizar el portfolio",
         "",
-        "El sitio es estático (HTML, CSS y JavaScript) y vive en la carpeta `docs/`,",
-        "lista para publicarse en **GitHub Pages**.",
+        "El portfolio ya está publicado en **GitHub Pages**:",
+        "",
+        "👉 **https://umharu.github.io/desarrollo-aplicaciones-2026/**",
+        "",
+        "El sitio es estático (HTML, CSS y JavaScript) y vive en la carpeta `docs/`.",
         "",
         "### Localmente",
         "",
@@ -185,7 +190,7 @@ def generar_readme_principal(alumnos: list[dict], stats: dict) -> str:
         "",
         "---",
         "",
-        f"_Documentación generada automáticamente el {hoy}. No editar manualmente._",
+        "<p align=\"center\">Made with love ❤️ by <strong>maximilian0.eth</strong></p>",
         "",
     ]
     return "\n".join(l)
