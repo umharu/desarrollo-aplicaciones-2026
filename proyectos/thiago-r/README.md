@@ -7,9 +7,9 @@
 
 ---
 
-## 1. CyberGuard Enterprise // Advanced HTTP Headers & CSP Auditor
+## 1. CyberGuard — Auditor de HTTP Headers & CSP
 
-![Captura de CyberGuard Enterprise // Advanced HTTP Headers & CSP Auditor](../../docs/assets/capturas/thiago-r-1.webp)
+![Captura de CyberGuard — Auditor de HTTP Headers & CSP](../../docs/assets/capturas/thiago-r-1.webp)
 
 Advanced HTTP Headers & CSP Security Intelligence Engine
 

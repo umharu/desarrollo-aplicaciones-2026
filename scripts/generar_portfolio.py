@@ -24,22 +24,28 @@ import comun  # noqa: E402
 def construir_modelo() -> dict:
     alumnos = comun.procesar()
     capturas = comun.cargar_capturas_meta()
+    curado = comun.cargar_curado()
 
     salida_alumnos = []
     for a in alumnos:
         producciones = []
         for prod in a["producciones"]:
             meta = capturas.get(prod["id"], {})
-            titulo = meta.get("titulo") or prod["titulo_neutral"]
-            descripcion = meta.get("descripcion") or ""
+            cur = curado.get(prod["id"], {})
+            # Los datos curados (si existen) tienen prioridad sobre lo auto-extraído.
+            titulo = cur.get("titulo") or meta.get("titulo") or prod["titulo_neutral"]
+            descripcion = cur.get("descripcion") or meta.get("descripcion") or ""
+            codigo = cur.get("url_repo") if "url_repo" in cur else prod["codigo"]
+            captura = cur.get("captura") if "captura" in cur else meta.get("captura")
             producciones.append(
                 {
                     "id": prod["id"],
                     "titulo": titulo,
                     "descripcion": descripcion,
+                    "tags": cur.get("tags", []),
                     "url": prod["url"],
-                    "codigo": prod["codigo"],
-                    "captura": meta.get("captura"),
+                    "codigo": codigo,
+                    "captura": captura,
                     "captura_ok": bool(meta.get("ok")),
                 }
             )
@@ -48,6 +54,7 @@ def construir_modelo() -> dict:
                 "alumno": a["alumno"],
                 "slug": a["slug"],
                 "github_perfil": a["github_perfil"],
+                "github_perfil_derivado": a["github_perfil_derivado"],
                 "github": a["github"],
                 "cantidad_producciones": a["cantidad_producciones"],
                 "producciones": producciones,

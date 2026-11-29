@@ -7,17 +7,17 @@
 
 ---
 
-## 1. Mundo Fútbol | Pasión, Estadísticas y Trivia
+## 1. Mundo Fútbol
 
-![Captura de Mundo Fútbol | Pasión, Estadísticas y Trivia](../../docs/assets/capturas/tomas-g-1.webp)
+![Captura de Mundo Fútbol](../../docs/assets/capturas/tomas-g-1.webp)
 
 Equipos de Leyenda, Posiciones y Trivia
 
 - 🔗 **Aplicación:** [https://web-futbol-topaz.vercel.app](https://web-futbol-topaz.vercel.app)
 
-## 2. Desafío Egresados 2026 - El Mensaje Oculto
+## 2. Cifrado Vigenère — El Mensaje Oculto
 
-![Captura de Desafío Egresados 2026 - El Mensaje Oculto](../../docs/assets/capturas/tomas-g-2.webp)
+![Captura de Cifrado Vigenère — El Mensaje Oculto](../../docs/assets/capturas/tomas-g-2.webp)
 
 Descifra el enigma para revelar el secreto de vuestro reencuentro de graduación.
 

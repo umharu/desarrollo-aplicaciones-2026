@@ -7,9 +7,9 @@
 
 ---
 
-## 1. GameZone | Gaming Community & Hub
+## 1. GameZone
 
-![Captura de GameZone | Gaming Community & Hub](../../docs/assets/capturas/aron-s-1.webp)
+![Captura de GameZone](../../docs/assets/capturas/aron-s-1.webp)
 
 Explora los mejores videojuegos del momento, mantente al día con las últimas noticias y guarda tus títulos favoritos en un solo lugar.
 

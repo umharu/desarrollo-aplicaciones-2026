@@ -7,11 +7,11 @@
 
 ---
 
-## 1. Primer Empleo | Guía y Herramientas para Recién Egresados
+## 1. Primer Empleo
 
-![Captura de Primer Empleo | Guía y Herramientas para Recién Egresados](../../docs/assets/capturas/lautaro-c-1.webp)
+![Captura de Primer Empleo](../../docs/assets/capturas/lautaro-c-1.webp)
 
-Plataforma interactiva para la inserción laboral de jóvenes recién egresados de la escuela secundaria: generador de CV en vivo, simulador de entrevistas, checklist y portal de vac…
+Plataforma interactiva para la inserción laboral de jóvenes recién egresados de la secundaria: generador de CV en vivo, simulador de entrevistas, checklist y portal de vacantes.
 
 - 🔗 **Aplicación:** [https://lautarocoaquira.vercel.app/](https://lautarocoaquira.vercel.app/)
 

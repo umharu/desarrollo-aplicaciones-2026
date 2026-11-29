@@ -36,32 +36,32 @@
 
 | Alumno | Proyecto | Aplicación | Código fuente |
 |--------|----------|------------|---------------|
-| Aaron P. | UEFA Champions League - Partidos y Resultados | [abrir](https://proyecto-champions.vercel.app/) | — |
-| Aaron P. | FuturoPro - Dashboard para Egresados | [abrir](https://proyecto-solucion-trabajo.vercel.app/) | — |
-| Agustin A. | GastoFácil - Control de Gastos | [abrir](https://trabajo-12-11.vercel.app/) | — |
-| Agustin A. | Simulador de Independencia y Presupuesto \| Egresados de Secundaria | [abrir](https://proyecto-vercel-chi-ochre.vercel.app/) | — |
-| Aron S. | GameZone \| Gaming Community & Hub | [abrir](https://trabajo-final-3-11-hq24.vercel.app/) | — |
-| Artem M. | DESPEJÁ // Consola de Descompresión Mental | [abrir](https://despeja-proyecto-final.vercel.app) | — |
-| Axel Y. | Mente en Equilibrio \| Bienestar Emocional | [abrir](https://12-11-wheat.vercel.app/) | — |
-| Ezequiel A. | Radiografía del Mercado de Pases y Devaluación | [abrir](https://trabajofinal-murex.vercel.app/) | — |
-| Ezequiel A. | 🎓 Gestor de Egresados - Control Financiero | [abrir](https://trabajo-practico-cyan-ten.vercel.app/) | — |
+| Aaron P. | UEFA Champions League | [abrir](https://proyecto-champions.vercel.app/) | — |
+| Aaron P. | FuturoPro — Dashboard para Egresados | [abrir](https://proyecto-solucion-trabajo.vercel.app/) | — |
+| Agustin A. | GastoFácil — Control de Gastos | [abrir](https://trabajo-12-11.vercel.app/) | — |
+| Agustin A. | Simulador de Independencia y Presupuesto | [abrir](https://proyecto-vercel-chi-ochre.vercel.app/) | — |
+| Aron S. | GameZone | [abrir](https://trabajo-final-3-11-hq24.vercel.app/) | — |
+| Artem M. | DESPEJÁ | [abrir](https://despeja-proyecto-final.vercel.app) | — |
+| Axel Y. | Mente en Equilibrio | [abrir](https://12-11-wheat.vercel.app/) | — |
+| Ezequiel A. | Radiografía del Mercado de Pases | [abrir](https://trabajofinal-murex.vercel.app/) | — |
+| Ezequiel A. | Gestor de Egresados — Control Financiero | [abrir](https://trabajo-practico-cyan-ten.vercel.app/) | — |
 | Genesis P. | ¿Qué Cocino Hoy? | [abrir](https://que-cocino-hoy-ruby.vercel.app/) | [ver](https://github.com/genesisnoeliapeche737-sudo/que-cocino-hoy) |
-| Genesis P. | Mi Ruta Académica \| Planificador de estudios | [abrir](https://planificador-estudios-planificador.vercel.app) | — |
-| Guido C. | Reanudar — Tu espacio de trabajo | [abrir](https://reanudar-app.vercel.app/) | — |
-| Guido C. | UniPrep - Preparación Universitaria Integral | [abrir](https://uniprep-fawn.vercel.app/) | — |
-| Lautaro C. | Primer Empleo \| Guía y Herramientas para Recién Egresados | [abrir](https://lautarocoaquira.vercel.app/) | — |
-| Liz P. | STAR HAIR SALON \| Elegancia y Estilo | [abrir](https://trabajado-practico.vercel.app/) | — |
-| Liz P. | BalanceU \| Planificador de Horarios & Balance Estudio-Trabajo-Vida | [abrir](https://proyecto-212.vercel.app/) | — |
-| Maximo P. | Copa Sudamericana 2024 \| Dashboard Interactivo | [abrir](https://trabajofinal-khaki-eight.vercel.app/) | — |
-| Maximo P. | Guía Profesional: LinkedIn + GitHub para Egresados Técnicos | [abrir](https://trabajo-practico-23-10.vercel.app/) | — |
-| Mia A. | Galería de Arte \| Cuadros Hechos a Mano | [abrir](https://proyecto-cuadros.vercel.app/) | — |
-| Miguel C. | EduPlanner - Planificador Académico Inteligente | [abrir](https://proyecto-final-seven-flame.vercel.app/) | — |
-| Sarah L. | DEStraba — Tu vida, sin vueltas \| Asistencia y Defensa del Consumidor Argentina | [abrir](https://destraba-argentina.vercel.app/) | — |
-| Steven A. | UniRoom - Alquileres y Roomies para Estudiantes | [abrir](https://stivi.vercel.app) | [ver](https://github.com/arevalossteven659-debug/Stivi) |
-| Thiago R. | CyberGuard Enterprise // Advanced HTTP Headers & CSP Auditor | [abrir](https://proyecto-serio.vercel.app/) | — |
+| Genesis P. | Mi Ruta Académica — Planificador de Estudios | [abrir](https://planificador-estudios-planificador.vercel.app) | — |
+| Guido C. | Reanudar | [abrir](https://reanudar-app.vercel.app/) | — |
+| Guido C. | UniPrep — Preparación Universitaria | [abrir](https://uniprep-fawn.vercel.app/) | — |
+| Lautaro C. | Primer Empleo | [abrir](https://lautarocoaquira.vercel.app/) | — |
+| Liz P. | Star Hair Salon | [abrir](https://trabajado-practico.vercel.app/) | — |
+| Liz P. | BalanceU — Estudio, Trabajo y Vida | [abrir](https://proyecto-212.vercel.app/) | — |
+| Maximo P. | Copa Sudamericana — Dashboard | [abrir](https://trabajofinal-khaki-eight.vercel.app/) | — |
+| Maximo P. | Guía LinkedIn + GitHub para Egresados | [abrir](https://trabajo-practico-23-10.vercel.app/) | — |
+| Mia A. | Galería de Arte — Cuadros Hechos a Mano | [abrir](https://proyecto-cuadros.vercel.app/) | — |
+| Miguel C. | EduPlanner — Planificador Académico | [abrir](https://proyecto-final-seven-flame.vercel.app/) | — |
+| Sarah L. | DEStraba — Defensa del Consumidor | [abrir](https://destraba-argentina.vercel.app/) | — |
+| Steven A. | UniRoom — Alquileres y Roomies | [abrir](https://stivi.vercel.app) | [ver](https://github.com/arevalossteven659-debug/Stivi) |
+| Thiago R. | CyberGuard — Auditor de HTTP Headers & CSP | [abrir](https://proyecto-serio.vercel.app/) | — |
 | Thiago R. | Gestor de Presupuesto para Estudiantes | [abrir](https://proyecto-21-eight.vercel.app/) | — |
-| Tomás G. | Mundo Fútbol \| Pasión, Estadísticas y Trivia | [abrir](https://web-futbol-topaz.vercel.app) | — |
-| Tomás G. | Desafío Egresados 2026 - El Mensaje Oculto | [abrir](https://cifrado-vigenere.vercel.app/) | — |
+| Tomás G. | Mundo Fútbol | [abrir](https://web-futbol-topaz.vercel.app) | — |
+| Tomás G. | Cifrado Vigenère — El Mensaje Oculto | [abrir](https://cifrado-vigenere.vercel.app/) | — |
 
 > Cada estudiante cuenta con su perfil o repositorio de GitHub y una o más
 > aplicaciones desplegadas en Vercel. El detalle, con capturas, está en el

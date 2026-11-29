@@ -7,9 +7,9 @@
 
 ---
 
-## 1. EduPlanner - Planificador Académico Inteligente
+## 1. EduPlanner — Planificador Académico
 
-![Captura de EduPlanner - Planificador Académico Inteligente](../../docs/assets/capturas/miguel-c-1.webp)
+![Captura de EduPlanner — Planificador Académico](../../docs/assets/capturas/miguel-c-1.webp)
 
 Organiza tus clases, mantén el control de tus tareas y calcula tu rendimiento académico.
 

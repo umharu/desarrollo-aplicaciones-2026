@@ -7,9 +7,9 @@
 
 ---
 
-## 1. UniRoom - Alquileres y Roomies para Estudiantes
+## 1. UniRoom — Alquileres y Roomies
 
-![Captura de UniRoom - Alquileres y Roomies para Estudiantes](../../docs/assets/capturas/steven-a-1.webp)
+![Captura de UniRoom — Alquileres y Roomies](../../docs/assets/capturas/steven-a-1.webp)
 
 La plataforma líder para estudiantes universitarios que buscan comodidad y la mejor convivencia.
 

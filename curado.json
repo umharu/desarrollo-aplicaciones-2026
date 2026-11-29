@@ -1,0 +1,269 @@
+{
+  "_comentario": "Datos curados por proyecto (editable a mano). 'titulo' y 'descripcion' sobrescriben lo auto-extraido; 'tags' alimentan los filtros; 'url_repo' es opcional; 'captura' opcional (ruta relativa a docs/). 'revisar': true marca items a confirmar por el docente.",
+  "aaron-p-1": {
+    "titulo": "UEFA Champions League",
+    "descripcion": "Temporada 2026/27 • Fase de Liga",
+    "url_app": "https://proyecto-champions.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Deportes"
+    ],
+    "captura": "assets/capturas/aaron-p-1.webp"
+  },
+  "aaron-p-2": {
+    "titulo": "FuturoPro — Dashboard para Egresados",
+    "descripcion": "Gestión Financiera & Planificador para Egresados",
+    "url_app": "https://proyecto-solucion-trabajo.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Finanzas/Egresados"
+    ],
+    "captura": "assets/capturas/aaron-p-2.webp"
+  },
+  "agustin-a-1": {
+    "titulo": "GastoFácil — Control de Gastos",
+    "descripcion": "Controla tus gastos, vive tranquilo",
+    "url_app": "https://trabajo-12-11.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Finanzas/Egresados"
+    ],
+    "captura": "assets/capturas/agustin-a-1.webp"
+  },
+  "agustin-a-2": {
+    "titulo": "Simulador de Independencia y Presupuesto",
+    "descripcion": "Guía práctica y financiera para egresados de secundaria",
+    "url_app": "https://proyecto-vercel-chi-ochre.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Finanzas/Egresados"
+    ],
+    "captura": "assets/capturas/agustin-a-2.webp"
+  },
+  "aron-s-1": {
+    "titulo": "GameZone",
+    "descripcion": "Explora los mejores videojuegos del momento, mantente al día con las últimas noticias y guarda tus títulos favoritos en un solo lugar.",
+    "url_app": "https://trabajo-final-3-11-hq24.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Juegos"
+    ],
+    "captura": "assets/capturas/aron-s-1.webp"
+  },
+  "artem-m-1": {
+    "titulo": "DESPEJÁ",
+    "descripcion": "Escribí todo lo que te genera resistencia en un solo bloque. El sistema lo separa y dosifica.",
+    "url_app": "https://despeja-proyecto-final.vercel.app",
+    "url_repo": null,
+    "tags": [
+      "Bienestar"
+    ],
+    "captura": "assets/capturas/artem-m-1.webp"
+  },
+  "axel-y-1": {
+    "titulo": "Mente en Equilibrio",
+    "descripcion": "Aplicación de bienestar emocional para el seguimiento del estado de ánimo.",
+    "url_app": "https://12-11-wheat.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Bienestar"
+    ],
+    "captura": "assets/capturas/axel-y-1.webp",
+    "revisar": true
+  },
+  "ezequiel-a-1": {
+    "titulo": "Radiografía del Mercado de Pases",
+    "descripcion": "Análisis comparativo de transferencias al exterior (2014 - 2024)",
+    "url_app": "https://trabajofinal-murex.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Deportes"
+    ],
+    "captura": "assets/capturas/ezequiel-a-1.webp"
+  },
+  "ezequiel-a-2": {
+    "titulo": "Gestor de Egresados — Control Financiero",
+    "descripcion": "Viaje de fin de curso, cena, fiesta y eventos 🎓✨",
+    "url_app": "https://trabajo-practico-cyan-ten.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Finanzas/Egresados"
+    ],
+    "captura": "assets/capturas/ezequiel-a-2.webp"
+  },
+  "genesis-p-1": {
+    "titulo": "¿Qué Cocino Hoy?",
+    "descripcion": "Encontrá recetas con los ingredientes que ya tenés en tu cocina.",
+    "url_app": "https://que-cocino-hoy-ruby.vercel.app/",
+    "url_repo": "https://github.com/genesisnoeliapeche737-sudo/que-cocino-hoy",
+    "tags": [
+      "Bienestar"
+    ],
+    "captura": "assets/capturas/genesis-p-1.webp",
+    "revisar": true
+  },
+  "genesis-p-2": {
+    "titulo": "Mi Ruta Académica — Planificador de Estudios",
+    "descripcion": "Organizá carreras, cursos, inscripciones y tareas de estudio en un solo lugar.",
+    "url_app": "https://planificador-estudios-planificador.vercel.app",
+    "url_repo": null,
+    "tags": [
+      "Educación"
+    ],
+    "captura": "assets/capturas/genesis-p-2.webp"
+  },
+  "guido-c-1": {
+    "titulo": "Reanudar",
+    "descripcion": "Reanudar: tu espacio para organizar y retomar tu trabajo.",
+    "url_app": "https://reanudar-app.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Educación"
+    ],
+    "captura": "assets/capturas/guido-c-1.webp",
+    "revisar": true
+  },
+  "guido-c-2": {
+    "titulo": "UniPrep — Preparación Universitaria",
+    "descripcion": "Tu plataforma de éxito universitario",
+    "url_app": "https://uniprep-fawn.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Educación"
+    ],
+    "captura": "assets/capturas/guido-c-2.webp"
+  },
+  "lautaro-c-1": {
+    "titulo": "Primer Empleo",
+    "descripcion": "Plataforma interactiva para la inserción laboral de jóvenes recién egresados de la secundaria: generador de CV en vivo, simulador de entrevistas, checklist y portal de vacantes.",
+    "url_app": "https://lautarocoaquira.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Finanzas/Egresados"
+    ],
+    "captura": "assets/capturas/lautaro-c-1.webp"
+  },
+  "liz-p-1": {
+    "titulo": "Star Hair Salon",
+    "descripcion": "En STAR HAIR SALON nos dedicamos a cuidar tu cabello con los mejores tratamientos y profesionales.",
+    "url_app": "https://trabajado-practico.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Comercio"
+    ],
+    "captura": "assets/capturas/liz-p-1.webp"
+  },
+  "liz-p-2": {
+    "titulo": "BalanceU — Estudio, Trabajo y Vida",
+    "descripcion": "Planificador de Horarios & Balance Estudio-Trabajo-Vida",
+    "url_app": "https://proyecto-212.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Bienestar",
+      "Educación"
+    ],
+    "captura": "assets/capturas/liz-p-2.webp"
+  },
+  "maximo-p-1": {
+    "titulo": "Copa Sudamericana — Dashboard",
+    "descripcion": "Cuadro completo, estadísticas avanzadas y goleadores de la fase final",
+    "url_app": "https://trabajofinal-khaki-eight.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Deportes"
+    ],
+    "captura": "assets/capturas/maximo-p-1.webp"
+  },
+  "maximo-p-2": {
+    "titulo": "Guía LinkedIn + GitHub para Egresados",
+    "descripcion": "Guía con pautas para construir los perfiles profesionales de LinkedIn y GitHub, orientada a egresados técnicos.",
+    "url_app": "https://trabajo-practico-23-10.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Finanzas/Egresados"
+    ],
+    "captura": null,
+    "revisar": true
+  },
+  "mia-a-1": {
+    "titulo": "Galería de Arte — Cuadros Hechos a Mano",
+    "descripcion": "Colección exclusiva de cuadros pintados a mano. Arte único para espacios con personalidad.",
+    "url_app": "https://proyecto-cuadros.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Comercio"
+    ],
+    "captura": "assets/capturas/mia-a-1.webp"
+  },
+  "miguel-c-1": {
+    "titulo": "EduPlanner — Planificador Académico",
+    "descripcion": "Organiza tus clases, mantén el control de tus tareas y calcula tu rendimiento académico.",
+    "url_app": "https://proyecto-final-seven-flame.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Educación"
+    ],
+    "captura": "assets/capturas/miguel-c-1.webp"
+  },
+  "sarah-l-1": {
+    "titulo": "DEStraba — Defensa del Consumidor",
+    "descripcion": "Plataforma ciudadana para resolver problemas cotidianos en Argentina: defensa del consumidor, aumentos indebidos, cortes de servicio, estafas virtuales y garantías.",
+    "url_app": "https://destraba-argentina.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Seguridad"
+    ],
+    "captura": "assets/capturas/sarah-l-1.webp",
+    "revisar": true
+  },
+  "steven-a-1": {
+    "titulo": "UniRoom — Alquileres y Roomies",
+    "descripcion": "La plataforma líder para estudiantes universitarios que buscan comodidad y la mejor convivencia.",
+    "url_app": "https://stivi.vercel.app",
+    "url_repo": "https://github.com/arevalossteven659-debug/Stivi",
+    "tags": [
+      "Comercio"
+    ],
+    "captura": "assets/capturas/steven-a-1.webp"
+  },
+  "thiago-r-1": {
+    "titulo": "CyberGuard — Auditor de HTTP Headers & CSP",
+    "descripcion": "Advanced HTTP Headers & CSP Security Intelligence Engine",
+    "url_app": "https://proyecto-serio.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Seguridad"
+    ],
+    "captura": "assets/capturas/thiago-r-1.webp"
+  },
+  "thiago-r-2": {
+    "titulo": "Gestor de Presupuesto para Estudiantes",
+    "descripcion": "Controla tus finanzas, alcanza tus metas.",
+    "url_app": "https://proyecto-21-eight.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Finanzas/Egresados"
+    ],
+    "captura": "assets/capturas/thiago-r-2.webp"
+  },
+  "tomas-g-1": {
+    "titulo": "Mundo Fútbol",
+    "descripcion": "Equipos de Leyenda, Posiciones y Trivia",
+    "url_app": "https://web-futbol-topaz.vercel.app",
+    "url_repo": null,
+    "tags": [
+      "Deportes"
+    ],
+    "captura": "assets/capturas/tomas-g-1.webp"
+  },
+  "tomas-g-2": {
+    "titulo": "Cifrado Vigenère — El Mensaje Oculto",
+    "descripcion": "Descifra el enigma para revelar el secreto de vuestro reencuentro de graduación.",
+    "url_app": "https://cifrado-vigenere.vercel.app/",
+    "url_repo": null,
+    "tags": [
+      "Seguridad"
+    ],
+    "captura": "assets/capturas/tomas-g-2.webp"
+  }
+}

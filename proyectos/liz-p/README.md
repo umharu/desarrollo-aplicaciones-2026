@@ -7,17 +7,17 @@
 
 ---
 
-## 1. STAR HAIR SALON | Elegancia y Estilo
+## 1. Star Hair Salon
 
-![Captura de STAR HAIR SALON | Elegancia y Estilo](../../docs/assets/capturas/liz-p-1.webp)
+![Captura de Star Hair Salon](../../docs/assets/capturas/liz-p-1.webp)
 
 En STAR HAIR SALON nos dedicamos a cuidar tu cabello con los mejores tratamientos y profesionales.
 
 - 🔗 **Aplicación:** [https://trabajado-practico.vercel.app/](https://trabajado-practico.vercel.app/)
 
-## 2. BalanceU | Planificador de Horarios & Balance Estudio-Trabajo-Vida
+## 2. BalanceU — Estudio, Trabajo y Vida
 
-![Captura de BalanceU | Planificador de Horarios & Balance Estudio-Trabajo-Vida](../../docs/assets/capturas/liz-p-2.webp)
+![Captura de BalanceU — Estudio, Trabajo y Vida](../../docs/assets/capturas/liz-p-2.webp)
 
 Planificador de Horarios & Balance Estudio-Trabajo-Vida
 

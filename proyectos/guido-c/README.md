@@ -7,17 +7,17 @@
 
 ---
 
-## 1. Reanudar — Tu espacio de trabajo
+## 1. Reanudar
 
-![Captura de Reanudar — Tu espacio de trabajo](../../docs/assets/capturas/guido-c-1.webp)
+![Captura de Reanudar](../../docs/assets/capturas/guido-c-1.webp)
 
 Reanudar: tu espacio para organizar y retomar tu trabajo.
 
 - 🔗 **Aplicación:** [https://reanudar-app.vercel.app/](https://reanudar-app.vercel.app/)
 
-## 2. UniPrep - Preparación Universitaria Integral
+## 2. UniPrep — Preparación Universitaria
 
-![Captura de UniPrep - Preparación Universitaria Integral](../../docs/assets/capturas/guido-c-2.webp)
+![Captura de UniPrep — Preparación Universitaria](../../docs/assets/capturas/guido-c-2.webp)
 
 Tu plataforma de éxito universitario
 

@@ -7,17 +7,17 @@
 
 ---
 
-## 1. UEFA Champions League - Partidos y Resultados
+## 1. UEFA Champions League
 
-![Captura de UEFA Champions League - Partidos y Resultados](../../docs/assets/capturas/aaron-p-1.webp)
+![Captura de UEFA Champions League](../../docs/assets/capturas/aaron-p-1.webp)
 
 Temporada 2026/27 • Fase de Liga
 
 - 🔗 **Aplicación:** [https://proyecto-champions.vercel.app/](https://proyecto-champions.vercel.app/)
 
-## 2. FuturoPro - Dashboard para Egresados
+## 2. FuturoPro — Dashboard para Egresados
 
-![Captura de FuturoPro - Dashboard para Egresados](../../docs/assets/capturas/aaron-p-2.webp)
+![Captura de FuturoPro — Dashboard para Egresados](../../docs/assets/capturas/aaron-p-2.webp)
 
 Gestión Financiera & Planificador para Egresados
 

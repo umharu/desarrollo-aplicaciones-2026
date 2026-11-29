@@ -7,9 +7,9 @@
 
 ---
 
-## 1. DESPEJÁ // Consola de Descompresión Mental
+## 1. DESPEJÁ
 
-![Captura de DESPEJÁ // Consola de Descompresión Mental](../../docs/assets/capturas/artem-m-1.webp)
+![Captura de DESPEJÁ](../../docs/assets/capturas/artem-m-1.webp)
 
 Escribí todo lo que te genera resistencia en un solo bloque. El sistema lo separa y dosifica.
 

@@ -7,9 +7,9 @@
 
 ---
 
-## 1. DEStraba — Tu vida, sin vueltas | Asistencia y Defensa del Consumidor Argentina
+## 1. DEStraba — Defensa del Consumidor
 
-![Captura de DEStraba — Tu vida, sin vueltas | Asistencia y Defensa del Consumidor Argentina](../../docs/assets/capturas/sarah-l-1.webp)
+![Captura de DEStraba — Defensa del Consumidor](../../docs/assets/capturas/sarah-l-1.webp)
 
 Plataforma ciudadana para resolver problemas cotidianos en Argentina: defensa del consumidor, aumentos indebidos, cortes de servicio, estafas virtuales y garantías.
 
