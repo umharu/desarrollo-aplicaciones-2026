@@ -12,9 +12,18 @@ el proyecto.
 
 Sitio estático (HTML + CSS + JavaScript, sin backend ni base de datos) que muestra,
 por alumno, las aplicaciones web que desarrollaron y desplegaron en Vercel, con
-capturas reales, enlaces a la app y al código fuente cuando corresponde. La
-documentación del repositorio (README principal y uno por alumno) se genera a partir
-de los mismos datos.
+capturas reales, enlaces a la app y al código fuente cuando corresponde.
+
+Documentación del repositorio:
+
+- `README.md` — documentación técnica del proyecto (automatización educativa:
+  extracción desde Google Classroom, procesamiento, IA, portfolio). Es de **autoría
+  manual**; el generador sólo actualiza su bloque de estadísticas entre los
+  marcadores `<!-- ESTADISTICAS:INICIO ... -->` / `<!-- ESTADISTICAS:FIN -->`.
+- `PRODUCCIONES.md` — catálogo de producciones (índice y tabla por alumno). **Generado**.
+- `proyectos/<slug>/README.md` — uno por alumno. **Generado**.
+- `documentacion/` — documentación del proceso de extracción (Google Apps Script de
+  referencia, ejemplos y capturas del producto final).
 
 ## Fuente de datos
 
@@ -61,7 +70,7 @@ playwright install chromium
 
 python scripts/capturar_webs.py          # 1) capturas  (docs/assets/capturas/ + capturas.json)
 python scripts/generar_portfolio.py      # 2) datos web (docs/data/proyectos.json)
-python scripts/generar_documentacion.py  # 3) README principal y por alumno
+python scripts/generar_documentacion.py  # 3) PRODUCCIONES.md, READMEs por alumno y stats del README
 ```
 
 Visualización local:
@@ -75,8 +84,9 @@ python3 -m http.server 8000 --directory docs   # http://localhost:8000
 - Código y comentarios en **español**.
 - Los scripts son **deterministas** e **idempotentes**: reejecutarlos no cambia el
   resultado salvo que cambien los datos o las capturas.
-- La documentación (`README.md` y `proyectos/*/README.md`) es **generada**: no editar a
-  mano; modificar los scripts o los datos y regenerar.
+- Documentación **generada** (no editar a mano; modificar scripts/datos y regenerar):
+  `PRODUCCIONES.md` y `proyectos/*/README.md`. El `README.md` es de **autoría manual**
+  (salvo su bloque de estadísticas, actualizado por el generador).
 - Identificadores/slugs: `nombre-inicial` en minúsculas y sin acentos (`slugify`).
 - El frontend sólo lee `docs/data/proyectos.json`; no agrega lógica de datos.
 - Ejecutar los scripts de Python de forma aislada (`python -I`) cuando se procesen datos.

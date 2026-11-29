@@ -73,38 +73,70 @@ def generar_readme_alumno(alumno: dict) -> str:
     return "\n".join(lineas)
 
 
-def generar_readme_principal(alumnos: list[dict], stats: dict) -> str:
+SITIO = "https://umharu.github.io/desarrollo-aplicaciones-2026/"
+
+# Marcadores del bloque de estadísticas que este script mantiene dentro del
+# README.md (de autoría manual). El resto del README no se toca.
+MARCADOR_INICIO = "<!-- ESTADISTICAS:INICIO (generado por scripts/generar_documentacion.py) -->"
+MARCADOR_FIN = "<!-- ESTADISTICAS:FIN -->"
+
+
+def bloque_estadisticas(stats: dict) -> str:
+    """Tabla de estadísticas actuales, calculada desde los datos del repo."""
+    return "\n".join(
+        [
+            MARCADOR_INICIO,
+            "",
+            "| Alumnos | Aplicaciones desplegadas | Enlaces de GitHub | Ciclo lectivo |",
+            "|:-------:|:------------------------:|:-----------------:|:-------------:|",
+            f"| {stats['alumnos']} | {stats['aplicaciones']} |"
+            f" {stats['github']} | {stats['ciclo']} |",
+            "",
+            MARCADOR_FIN,
+        ]
+    )
+
+
+def actualizar_estadisticas_readme(stats: dict) -> bool:
+    """Actualiza en el README el bloque entre los marcadores de estadísticas.
+
+    No modifica ninguna otra parte del README. Devuelve True si pudo actualizar.
+    """
+    readme = comun.RAIZ / "README.md"
+    if not readme.exists():
+        return False
+    texto = readme.read_text(encoding="utf-8")
+    if MARCADOR_INICIO not in texto or MARCADOR_FIN not in texto:
+        return False
+    antes = texto.split(MARCADOR_INICIO)[0]
+    despues = texto.split(MARCADOR_FIN)[1]
+    nuevo = antes + bloque_estadisticas(stats) + despues
+    readme.write_text(nuevo, encoding="utf-8")
+    return True
+
+
+def generar_catalogo(alumnos: list[dict], stats: dict) -> str:
+    """Catálogo completo de producciones estudiantiles (PRODUCCIONES.md).
+
+    Documento generado automáticamente a partir de los datos del repositorio.
+    La narrativa técnica del proyecto vive en el README.md principal.
+    """
     l = [
-        "# Desarrollo de aplicaciones 2026",
+        "# Catálogo de producciones estudiantiles — 2026",
         "",
-        "### Portfolio de producciones estudiantiles",
+        "> Listado completo generado automáticamente a partir de los datos del",
+        "> repositorio. Para la documentación técnica del proyecto, ver el",
+        "> [README principal](README.md).",
         "",
-        "Repositorio que reúne y documenta las aplicaciones web desarrolladas por los",
-        "estudiantes de la materia **Desarrollo de aplicaciones** (nivel secundario)",
-        "durante el ciclo lectivo 2026.",
+        f"🌐 **Portfolio en vivo:** {SITIO}",
         "",
-        "El proyecto pone en valor el **aprendizaje**, la **creatividad**, la",
-        "**resolución de problemas** y el desarrollo de aplicaciones reales mediante",
-        "herramientas digitales, desde la idea hasta el despliegue en producción.",
-        "",
-        "### 🌐 Sitio en vivo",
-        "",
-        "**https://umharu.github.io/desarrollo-aplicaciones-2026/**",
-        "",
-        "## 🎯 Objetivos",
-        "",
-        "- Visibilizar y celebrar el trabajo realizado por cada estudiante.",
-        "- Ofrecer un acceso ordenado a las aplicaciones desplegadas y a su código.",
-        "- Documentar las producciones de forma clara, accesible y mantenible.",
-        "- Promover una cultura de portfolio profesional desde la escuela secundaria.",
-        "",
-        "## 📊 Estadísticas generales",
+        "## Estadísticas generales",
         "",
         "| Alumnos | Aplicaciones desplegadas | Enlaces de GitHub | Ciclo lectivo |",
         "|:-------:|:------------------------:|:-----------------:|:-------------:|",
         f"| {stats['alumnos']} | {stats['aplicaciones']} | {stats['github']} | {stats['ciclo']} |",
         "",
-        "## 👥 Índice de alumnos",
+        "## Índice de alumnos",
         "",
     ]
     for a in alumnos:
@@ -129,64 +161,9 @@ def generar_readme_principal(alumnos: list[dict], stats: dict) -> str:
             )
     l += [
         "",
-        "## 🔗 Enlaces",
-        "",
-        "Cada estudiante cuenta con su perfil o repositorio de GitHub y una o más",
-        "aplicaciones desplegadas en Vercel. El detalle completo, con capturas, está",
-        "en el README individual de cada alumno (ver índice) y en el portfolio web.",
-        "",
-        "## 💻 Cómo visualizar el portfolio",
-        "",
-        "El portfolio ya está publicado en **GitHub Pages**:",
-        "",
-        "👉 **https://umharu.github.io/desarrollo-aplicaciones-2026/**",
-        "",
-        "El sitio es estático (HTML, CSS y JavaScript) y vive en la carpeta `docs/`.",
-        "",
-        "### Localmente",
-        "",
-        "```bash",
-        "python3 -m http.server 8000 --directory docs",
-        "# luego abrir http://localhost:8000",
-        "```",
-        "",
-        "### Regenerar el portfolio",
-        "",
-        "Cuando se agreguen o modifiquen producciones en el archivo de datos de origen:",
-        "",
-        "```bash",
-        "python3 -m venv .venv && source .venv/bin/activate",
-        "pip install -r requirements.txt",
-        "playwright install chromium",
-        "",
-        "python scripts/capturar_webs.py         # capturas (usa --force para rehacer)",
-        "python scripts/generar_portfolio.py     # datos del sitio (docs/data/proyectos.json)",
-        "python scripts/generar_documentacion.py # README principal y por alumno",
-        "```",
-        "",
-        "## 🔒 Privacidad",
-        "",
-        "- Sólo se publica el **nombre de pila y la inicial del apellido** de cada estudiante.",
-        "- No se publican correos, identificadores institucionales ni credenciales.",
-        "- No se modifican ni se copian íntegramente los repositorios originales.",
-        "- Se conserva la autoría original de cada producción.",
-        "",
-        "## 🗂️ Estructura del proyecto",
-        "",
-        "```",
-        "desarrollo-aplicaciones-2026/",
-        "├── README.md                 ← este archivo (generado)",
-        "├── CLAUDE.md                 ← contexto y convenciones del proyecto",
-        "├── requirements.txt",
-        "├── scripts/                  ← automatización (capturas, portfolio, docs)",
-        "├── proyectos/                ← un README por alumno (generado)",
-        "└── docs/                     ← sitio estático para GitHub Pages",
-        "    ├── index.html",
-        "    ├── css/styles.css",
-        "    ├── js/app.js",
-        "    ├── data/proyectos.json   ← datos derivados (generado)",
-        "    └── assets/capturas/      ← capturas de las aplicaciones",
-        "```",
+        "> Cada estudiante cuenta con su perfil o repositorio de GitHub y una o más",
+        "> aplicaciones desplegadas en Vercel. El detalle, con capturas, está en el",
+        "> README individual de cada alumno (ver índice) y en el portfolio web.",
         "",
         "---",
         "",
@@ -201,10 +178,16 @@ def main() -> None:
     alumnos = modelo["alumnos"]
     stats = modelo["estadisticas"]
 
-    # README principal.
-    readme = generar_readme_principal(alumnos, stats)
-    (comun.RAIZ / "README.md").write_text(readme, encoding="utf-8")
-    print("README.md principal generado.")
+    # Catálogo de producciones (datos derivados; el README es de autoría manual).
+    catalogo = generar_catalogo(alumnos, stats)
+    (comun.RAIZ / "PRODUCCIONES.md").write_text(catalogo, encoding="utf-8")
+    print("PRODUCCIONES.md generado.")
+
+    # Actualiza sólo el bloque de estadísticas dentro del README (si existe).
+    if actualizar_estadisticas_readme(stats):
+        print("README.md: bloque de estadísticas actualizado.")
+    else:
+        print("README.md: sin bloque de estadísticas para actualizar (se omite).")
 
     # README por alumno.
     comun.DIR_PROYECTOS.mkdir(parents=True, exist_ok=True)

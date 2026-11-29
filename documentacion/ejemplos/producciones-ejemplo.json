@@ -1,0 +1,21 @@
+[
+  {
+    "alumno": "Juan P.",
+    "github": [
+      "https://github.com/usuario-ejemplo"
+    ],
+    "vercel": [
+      "https://proyecto-ejemplo.vercel.app"
+    ]
+  },
+  {
+    "alumno": "Lucía G.",
+    "github": [
+      "https://github.com/usuario-ejemplo/aplicacion"
+    ],
+    "vercel": [
+      "https://aplicacion-ejemplo.vercel.app",
+      "https://segundo-proyecto-ejemplo.vercel.app"
+    ]
+  }
+]
