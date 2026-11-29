@@ -368,7 +368,7 @@ a { color: var(--azul-claro); }
 .btn__icono { width: 16px; height: 16px; }
 .btn--primario {
   color: #fff;
-  background: linear-gradient(100deg, var(--azul), var(--violeta));
+  background: linear-gradient(100deg, #2563eb, #7c3aed);
 }
 .btn--primario:hover,
 .btn--primario:focus-visible { transform: translateY(-2px); }
@@ -493,7 +493,7 @@ html.js .filtros.js-only { display: flex; }
 .filtro.is-active {
   color: #fff;
   border-color: transparent;
-  background: linear-gradient(100deg, var(--azul), var(--violeta));
+  background: linear-gradient(100deg, #2563eb, #7c3aed);
 }
 
 /* -------------------------- Tags en tarjeta ---------------------------- */
@@ -568,7 +568,7 @@ html.js .filtros.js-only { display: flex; }
   font-size: 0.75rem;
   font-weight: 600;
   color: #fff;
-  background: linear-gradient(100deg, var(--azul), var(--violeta));
+  background: linear-gradient(100deg, #2563eb, #7c3aed);
   border-radius: 50%;
 }
 .sobre__tools {
